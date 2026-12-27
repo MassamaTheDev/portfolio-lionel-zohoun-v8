@@ -190,13 +190,29 @@ const contenus: FileCollection = {
   ],
 }
 
+// En ligne, le mot de passe se demande sur /admin/compte/, et GitHub passe par notre serveur, qui garde le jeton.
+// En développement, rien de tout ça : on travaille sur le dossier local.
+const online = !import.meta.env.DEV
+if (online) {
+  let token = ''
+  try {
+    token = JSON.parse(localStorage.getItem('sveltia-cms.user') ?? '{}').token ?? ''
+  } catch { /* stockage illisible : on se reconnecte */ }
+  const session = await fetch('/api/admin/session', { headers: { Authorization: `token ${token}` } })
+  if (session.status === 401) {
+    location.replace('/admin/compte/')
+    await new Promise(() => {}) // la page s'en va : ne pas ouvrir le CMS entre-temps
+  }
+}
+
 CMS.init({
   config: {
     load_config_file: false,
     app_title: 'Back-office du portfolio',
     logo: { src: logo },
     // Un autre dépôt ? Changer cette ligne.
-    backend: { name: 'github', repo: 'MassamaTheDev/portfolio-lionel-zohoun-v8', branch: 'main', auth_methods: ['token'] },
+    backend: { name: 'github', repo: 'MassamaTheDev/portfolio-lionel-zohoun-v8', branch: 'main', auth_methods: ['token'], ...(online && { api_root: location.origin }) },
+    ...(online && { logout_redirect_url: '/admin/compte/' }),
     media_folder: '/src/assets/photos',
     public_folder: '/src/assets/photos',
     media_libraries: {

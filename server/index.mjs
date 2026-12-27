@@ -4,14 +4,15 @@ import { createServer } from 'node:http'
 import { fileURLToPath } from 'node:url'
 import nodemailer from 'nodemailer'
 import sirv from 'sirv'
+import { acceptable, createReset, githubReady, isReset, isSession, login, setPassword, toGithub } from './admin.mjs'
 
 // Réglé pour Gmail : il ne manque que SMTP_PASS, un « mot de passe d'application » Google, à écrire seulement dans Coolify.
-const { PORT = 3000, MESSAGES_FILE = 'messages.jsonl', SMTP_HOST = 'smtp.gmail.com', SMTP_PORT = 465, SMTP_USER = 'lioneldzohoun@gmail.com', SMTP_PASS, CONTACT_TO = SMTP_USER } = process.env
+const { PORT = 3000, MESSAGES_FILE = 'messages.jsonl', SMTP_HOST = 'smtp.gmail.com', SMTP_PORT = 465, SMTP_USER = 'lioneldzohoun@gmail.com', SMTP_PASS, CONTACT_TO = SMTP_USER, ADMIN_EMAIL = CONTACT_TO, SITE_URL } = process.env
 // Google affiche ce mot de passe en quatre groupes : les espaces ne comptent pas.
 const password = SMTP_HOST === 'smtp.gmail.com' ? SMTP_PASS?.replace(/\s/g, '') : SMTP_PASS
 
 const MAX_BODY = 20_000 // octets : le formulaire le plus long tient largement dedans
-const LIMIT = 5 // messages par visiteur...
+const LIMIT = 5 // messages, ou essais de mot de passe, par visiteur...
 const WINDOW = 10 * 60_000 // ...toutes les dix minutes
 
 /** Vérifie ce qui arrive : le navigateur peut être contourné, on ne lui fait donc pas confiance. */
@@ -67,29 +68,81 @@ const send = ({ name, email, message }) =>
     ? attempt('E-mail non envoyé :', mailer.sendMail({ from: { name: 'Portfolio', address: SMTP_USER }, to: CONTACT_TO, replyTo: { name, address: email }, subject: `Portfolio : message de ${name}`, text: `${message}\n\n${name}\n${email}` }))
     : Promise.resolve(false)
 
-async function contact(req, res) {
-  const answer = (status, error) => {
-    res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...(status === 413 && { Connection: 'close' }) })
-    res.end(JSON.stringify(error ? { error } : { ok: true }))
-  }
-  if (req.method !== 'POST') return answer(405, 'method')
+// Derrière Coolify, la dernière adresse de la liste est celle vue par le proxy, donc la seule fiable.
+const visitor = (req) => req.headers['x-forwarded-for']?.split(',').at(-1).trim() || req.socket.remoteAddress
+
+const answerTo = (res) => (status, error, data) => {
+  res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...(status === 413 && { Connection: 'close' }) })
+  res.end(JSON.stringify(error ? { error } : { ok: true, ...data }))
+}
+
+/** Ce qui rend une demande irrecevable avant même de la lire : [code, raison], ou rien. */
+function refused(req) {
+  if (req.method !== 'POST') return [405, 'method']
   // Seules nos pages peuvent écrire : un autre site ne peut pas envoyer de formulaire à la place du visiteur.
   const origin = req.headers.origin
-  if (origin && URL.parse(origin)?.host !== req.headers.host) return answer(403, 'origin')
-  if (!req.headers['content-type']?.startsWith('application/json')) return answer(415, 'type')
-  if (Number(req.headers['content-length']) > MAX_BODY) return answer(413, 'size')
+  if (origin && URL.parse(origin)?.host !== req.headers.host) return [403, 'origin']
+  if (!req.headers['content-type']?.startsWith('application/json')) return [415, 'type']
+  if (Number(req.headers['content-length']) > MAX_BODY) return [413, 'size']
+}
+
+async function contact(req, res) {
+  const answer = answerTo(res)
+  const refusal = refused(req)
+  if (refusal) return answer(...refusal)
   const body = await read(req)
   if (body?.website) return answer(201) // Champ piège rempli : un robot. On répond comme si tout allait bien.
   const entry = check(body)
   if (!entry) return answer(422, 'fields')
-  // Derrière Coolify, la dernière adresse de la liste est celle vue par le proxy, donc la seule fiable.
-  if (tooMany(req.headers['x-forwarded-for']?.split(',').at(-1).trim() || req.socket.remoteAddress)) return answer(429, 'rate')
+  if (tooMany(visitor(req))) return answer(429, 'rate')
   // D'abord enregistrer, ensuite envoyer : si l'e-mail échoue, le message n'est pas perdu.
   if (await save(entry)) {
     answer(201)
     await send(entry)
   } else if (await send(entry)) answer(201)
   else answer(500, 'server')
+}
+
+const session = (req) => isSession(req.headers.authorization?.split(' ')[1])
+
+/** Le mot de passe du back-office. Une réussite donne une session, que le CMS présente ensuite à la place d'un jeton GitHub. */
+async function admin(req, res, action) {
+  const answer = answerTo(res)
+  if (action === 'session') return (await session(req)) ? answer(200) : answer(401, 'session')
+  const refusal = refused(req)
+  if (refusal) return answer(...refusal)
+  if (!['connexion', 'changer', 'oubli', 'nouveau'].includes(action)) return answer(404, 'action')
+  if (tooMany(`${action} ${visitor(req)}`)) return answer(429, 'rate')
+  const body = (await read(req)) ?? {}
+
+  if (action === 'oubli') {
+    // L'adresse du lien vient du réglage, jamais de la demande : sinon un tiers pourrait la détourner.
+    if (!mailer || !SITE_URL) {
+      console.error('Récupération impossible : SMTP_PASS et SITE_URL doivent être disponibles au runtime.')
+      return answer(503, 'mail')
+    }
+    const link = `${SITE_URL.replace(/\/$/, '')}/admin/compte/#jeton=${await createReset()}`
+    const sent = await attempt('Lien de récupération non envoyé :', mailer.sendMail({ from: { name: 'Portfolio', address: SMTP_USER }, to: ADMIN_EMAIL, subject: 'Back-office : choisir un nouveau mot de passe', text: `Pour choisir un nouveau mot de passe, ouvre ce lien dans les 30 minutes :\n\n${link}\n\nTu n'as rien demandé ? Ignore ce message, ton mot de passe ne change pas.` }))
+    return sent ? answer(200) : answer(503, 'mail')
+  }
+
+  if (action === 'connexion') {
+    const token = await login(body.password)
+    if (!token) return answer(401, 'password')
+    return (await githubReady()) ? answer(200, null, { token }) : answer(503, 'github')
+  }
+
+  if (!acceptable(body.next)) return answer(422, 'weak')
+  if (action === 'changer' && !(await login(body.password))) return answer(401, 'password')
+  if (action === 'nouveau' && !(await isReset(body.reset))) return answer(401, 'link')
+  await setPassword(body.next)
+  answer(200)
+}
+
+/** Le CMS parle à GitHub par ici : sans session valable, rien ne passe. */
+async function cms(req, res, path) {
+  if (!(await session(req))) return answerTo(res)(401, 'session')
+  await toGithub(req, res, path)
 }
 
 const pages = sirv(fileURLToPath(new URL('../dist', import.meta.url)), {
@@ -109,8 +162,14 @@ export const server = createServer((req, res) => {
   res.setHeader('X-Frame-Options', 'SAMEORIGIN')
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin')
   const path = req.url.split('?')[0]
-  if (path === '/api/contact') return void contact(req, res).catch((error) => { console.error(error); if (!res.headersSent) res.writeHead(500); res.end() })
+  const run = (work) => void work.catch((error) => { console.error(error); if (!res.headersSent) res.writeHead(500); res.end() })
+  if (path === '/api/contact') return run(contact(req, res))
+  if (path.startsWith('/api/admin/')) return run(admin(req, res, path.slice('/api/admin/'.length)))
+  if (path === '/api/graphql') return run(cms(req, res, '/graphql'))
+  if (path.startsWith('/api/v3/')) return run(cms(req, res, req.url.slice('/api/v3'.length)))
   if (path === '/api/sante') return void res.end('ok')
+  // Le CMS croit que GitHub est à notre adresse : ses liens « voir sur GitHub » repartent d'ici.
+  if (path.startsWith('/MassamaTheDev/')) return void res.writeHead(302, { Location: `https://github.com${req.url}` }).end()
   pages(req, res)
 })
 

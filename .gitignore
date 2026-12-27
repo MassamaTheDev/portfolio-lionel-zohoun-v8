@@ -25,4 +25,5 @@ dist-ssr
 apercu
 .prerender
 messages.jsonl
+admin.json
 .env

@@ -7,6 +7,7 @@ Un bureau macOS en React, une version simple sur une page, un back-office et un 
 | `/` | Le bureau |
 | `/simple/` | La version simple, écrite en HTML complet pour Google et les lecteurs d'écran |
 | `/admin/` | Le back-office |
+| `/admin/compte/` | Connexion au back-office, changement et oubli du mot de passe |
 | `/api/contact` | Le service du formulaire |
 
 ## Travailler sur ton ordinateur
@@ -43,13 +44,14 @@ Un autre nom de dépôt ? Change aussi la ligne `backend` dans `admin/main.ts`.
 1. Nouvelle ressource, depuis ton dépôt GitHub, branche `main`.
 2. Type de build : **Railpack** (réglé par `railpack.json`, laisse vides les commandes d'installation, de build et de démarrage). « Site statique » décoché. Port exposé : **3000**.
 3. Domaine : ton adresse, avec `https://`.
-4. Stockage persistant : un volume monté sur **`/data`**. Sans lui, les messages enregistrés disparaissent à chaque mise à jour.
+4. Stockage persistant : un volume monté sur **`/data`**, indispensable. Il garde les messages et le mot de passe du back-office. Sans lui, le mot de passe ne peut pas être enregistré.
 5. Variables d'environnement :
 
 | Variable | Valeur | À savoir |
 |---|---|---|
-| `SITE_URL` | `https://ton-domaine.fr` | Disponible **au build**. Sert au plan du site et à l'image de partage. |
+| `SITE_URL` | `https://ton-domaine.fr` | Disponible **au build et au runtime**. Sert au plan du site, à l'image de partage et au lien de récupération du mot de passe. |
 | `SMTP_PASS` | ton mot de passe d'application Google | **Runtime seulement**, pas au build. Voir « Recevoir les messages dans Gmail ». Uniquement dans Coolify, jamais dans le code. |
+| `GITHUB_TOKEN` | un jeton GitHub | **Runtime seulement**, pas au build. Voir « Le back-office ». |
 
 6. Healthcheck : type HTTP, port `3000`, chemin `/api/sante`. L'ancienne version reste en ligne jusqu'à ce que la nouvelle réponde.
 7. Déploie, puis active le déploiement automatique : chaque envoi sur GitHub met le site à jour.
@@ -89,9 +91,21 @@ Ce fichier contient des noms et des e-mails : supprime les anciens messages quan
 
 ## Le back-office
 
-1. Sur GitHub : Settings, Developer settings, Personal access tokens, Fine-grained tokens. Crée un jeton limité au dépôt `portfolio-lionel-zohoun-v8`, avec « Contents » en lecture et écriture.
-2. Ouvre `/admin/`, connecte-toi avec ce jeton. Il reste dans ton navigateur : ne le mets jamais dans le code.
-3. Modifie, enregistre. Chaque enregistrement est un commit GitHub, donc tu peux revenir en arrière. Le site se met à jour tout seul après le build.
+Un seul mot de passe ouvre le back-office. Le serveur garde le jeton GitHub : il n'arrive jamais dans le navigateur.
+
+**Première mise en route**
+
+1. Sur GitHub : Settings, Developer settings, Personal access tokens, Fine-grained tokens. Crée un jeton limité au dépôt `portfolio-lionel-zohoun-v8`, avec « Contents » en lecture et écriture. Note sa date d'expiration : il faudra le renouveler.
+2. Dans Coolify, colle-le dans `GITHUB_TOKEN`, puis redéploie.
+3. Ouvre `/admin/`, clique sur « Mot de passe oublié ? » : le lien reçu par mail sert à choisir ton premier mot de passe (12 caractères au moins).
+
+**Ensuite**
+
+- Changer de mot de passe : déconnecte-toi, ou ouvre `/admin/compte/`, puis « Changer de mot de passe ». Tous les appareils sont déconnectés.
+- Mot de passe oublié : un lien valable 30 minutes, qui ne sert qu'une fois, part vers `CONTACT_TO`, ou vers `ADMIN_EMAIL` si tu remplis cette variable.
+- Une session dure sept jours. Cinq essais de connexion par visiteur toutes les dix minutes.
+
+Modifie, enregistre. Chaque enregistrement est un commit GitHub, donc tu peux revenir en arrière. Le site se met à jour tout seul après le build.
 
 **Projets.** Une fiche par projet : nouveau, supprimer, réorganiser, dupliquer. Dans la fiche :
 
@@ -148,6 +162,6 @@ src/
 
 Dans un import, `@/` veut dire « depuis src/ ». Pas de fichier CSS par composant : les styles sont des classes Tailwind, écrites dans le composant.
 
-Ailleurs : `admin/main.ts` contient les champs du back-office, `server/index.mjs` le serveur et le formulaire.
+Ailleurs : `admin/main.ts` contient les champs du back-office, `admin/compte/` la page de connexion, `server/index.mjs` le serveur et le formulaire, `server/admin.mjs` le mot de passe.
 
 `npm run build:apercu` fabrique le bureau dans un seul fichier HTML, pratique pour montrer une version avant de la mettre en ligne. Le formulaire y est simulé.

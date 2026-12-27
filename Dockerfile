@@ -14,7 +14,7 @@ ENV NODE_ENV=production PORT=3000 MESSAGES_FILE=/data/messages.jsonl
 WORKDIR /app/server
 COPY server/package.json server/package-lock.json ./
 RUN npm ci --omit=dev
-COPY server/index.mjs ./
+COPY server/index.mjs server/admin.mjs ./
 COPY --from=build /app/dist ../dist
 RUN mkdir /data && chown node:node /data
 USER node
