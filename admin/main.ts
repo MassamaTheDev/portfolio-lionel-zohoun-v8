@@ -196,7 +196,7 @@ CMS.init({
     app_title: 'Back-office du portfolio',
     logo: { src: logo },
     // Un autre dépôt ? Changer cette ligne.
-    backend: { name: 'github', repo: 'MassamaTheDev/portfolio', branch: 'main', auth_methods: ['token'] },
+    backend: { name: 'github', repo: 'MassamaTheDev/portfolio-lionel-zohoun-v8', branch: 'main', auth_methods: ['token'] },
     media_folder: '/src/assets/photos',
     public_folder: '/src/assets/photos',
     media_libraries: {

@@ -26,13 +26,13 @@ npm run build    # le site final, dans dist/
 
 ### 1. Envoyer le code sur GitHub
 
-Crée un dépôt vide nommé `portfolio` sur ton compte MassamaTheDev, puis dans ce dossier :
+Crée un dépôt vide nommé `portfolio-lionel-zohoun-v8` sur ton compte MassamaTheDev, puis dans ce dossier :
 
 ```bash
 git init -b main
 git add .
 git commit -m "Portfolio, première version"
-git remote add origin https://github.com/MassamaTheDev/portfolio.git
+git remote add origin https://github.com/MassamaTheDev/portfolio-lionel-zohoun-v8.git
 git push -u origin main
 ```
 
@@ -41,7 +41,7 @@ Un autre nom de dépôt ? Change aussi la ligne `backend` dans `admin/main.ts`.
 ### 2. Créer l'application dans Coolify
 
 1. Nouvelle ressource, depuis ton dépôt GitHub, branche `main`.
-2. Type de build : **Dockerfile**. Port exposé : **3000**.
+2. Type de build : **Railpack** (réglé par `railpack.json`, laisse vides les commandes d'installation, de build et de démarrage). « Site statique » décoché. Port exposé : **3000**.
 3. Domaine : ton adresse, avec `https://`.
 4. Stockage persistant : un volume monté sur **`/data`**. Sans lui, les messages enregistrés disparaissent à chaque mise à jour.
 5. Variables d'environnement :
@@ -49,9 +49,10 @@ Un autre nom de dépôt ? Change aussi la ligne `backend` dans `admin/main.ts`.
 | Variable | Valeur | À savoir |
 |---|---|---|
 | `SITE_URL` | `https://ton-domaine.fr` | Disponible **au build**. Sert au plan du site et à l'image de partage. |
-| `SMTP_PASS` | ton mot de passe d'application Google | Voir « Recevoir les messages dans Gmail ». Uniquement dans Coolify, jamais dans le code. |
+| `SMTP_PASS` | ton mot de passe d'application Google | **Runtime seulement**, pas au build. Voir « Recevoir les messages dans Gmail ». Uniquement dans Coolify, jamais dans le code. |
 
-6. Déploie, puis active le déploiement automatique : chaque envoi sur GitHub met le site à jour.
+6. Healthcheck : type HTTP, port `3000`, chemin `/api/sante`. L'ancienne version reste en ligne jusqu'à ce que la nouvelle réponde.
+7. Déploie, puis active le déploiement automatique : chaque envoi sur GitHub met le site à jour.
 
 ### 3. Vérifier
 
@@ -88,7 +89,7 @@ Ce fichier contient des noms et des e-mails : supprime les anciens messages quan
 
 ## Le back-office
 
-1. Sur GitHub : Settings, Developer settings, Personal access tokens, Fine-grained tokens. Crée un jeton limité au dépôt `portfolio`, avec « Contents » en lecture et écriture.
+1. Sur GitHub : Settings, Developer settings, Personal access tokens, Fine-grained tokens. Crée un jeton limité au dépôt `portfolio-lionel-zohoun-v8`, avec « Contents » en lecture et écriture.
 2. Ouvre `/admin/`, connecte-toi avec ce jeton. Il reste dans ton navigateur : ne le mets jamais dans le code.
 3. Modifie, enregistre. Chaque enregistrement est un commit GitHub, donc tu peux revenir en arrière. Le site se met à jour tout seul après le build.
 
