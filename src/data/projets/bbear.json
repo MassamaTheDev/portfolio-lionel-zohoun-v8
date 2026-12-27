@@ -1,0 +1,52 @@
+{
+  "title": "BBear",
+  "visible": true,
+  "folder": "Ikoniq",
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/bbear-1.webp",
+      "alt": {
+        "fr": "BBear, application 1",
+        "en": "BBear, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/bbear-2.webp",
+      "alt": {
+        "fr": "BBear, application 2",
+        "en": "BBear, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/bbear-planche.webp",
+      "alt": {
+        "fr": "BBear, planche complète",
+        "en": "BBear, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "BBear",
+    "en": "BBear"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "IKONIQ Ltd",
+    "en": "IKONIQ Ltd"
+  },
+  "order": 16
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Enjoy Tacos Web design",
+  "visible": true,
+  "folder": "Enjoy Tacos",
+  "flags": [
+    "web"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": false,
+  "link": "https://enjoytacos.com",
+  "previews": [
+    {
+      "image": "/src/assets/photos/enjoy-site.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, pages du site",
+        "en": "Enjoy Tacos, website pages"
+      }
+    },
+    {
+      "image": "/src/assets/photos/enjoy-accueil.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, sections de la page d'accueil",
+        "en": "Enjoy Tacos, home page sections"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "La landing page modulaire d'une chaîne de fast-food, pensée pour changer de promo sans être redessinée.",
+    "en": "A modular landing page for a fast-food chain, built to swap promos without a redesign."
+  },
+  "client": {
+    "fr": "Enjoy Tacos, France, chaîne multi-sites",
+    "en": "Enjoy Tacos, France, multi-location chain"
+  },
+  "role": {
+    "fr": "UI designer",
+    "en": "UI designer"
+  },
+  "stack": [
+    "Photoshop",
+    "Figma",
+    "FigJam"
+  ],
+  "challenge": {
+    "fr": "Une page d'accueil rapide, pensée pour convertir. J'ai dessiné l'interface à partir des wireframes fournis, jusqu'au handoff, en gardant la marque cohérente d'une section à l'autre.\n\nEnjoy Tacos multiplie les promotions, mais sa présence web était lente à mettre à jour et en décalage avec ses campagnes. Les visiteurs devaient chercher le menu, un restaurant ou l'appli.",
+    "en": "A fast-paced landing page that converts. I designed the interface from the wireframes provided, through to handoff, keeping the brand coherent across every section.\n\nEnjoy Tacos ran frequent promotions, but its web presence was slow to update and inconsistent with its campaigns. Visitors had to hunt for the menu, a restaurant or the app."
+  },
+  "message": {
+    "fr": "La promo, le menu et le resto le plus proche, sans chercher.",
+    "en": "The deal, the menu and the nearest restaurant, no searching."
+  },
+  "solution": {
+    "fr": "Transformer les wireframes fournis en une UI modulaire : des blocs réutilisables pour le hero, les promotions, le menu, le localisateur de restaurants et la franchise, tous construits sur le violet et le jaune de la marque.",
+    "en": "Turn the wireframes provided into a modular UI: reusable blocks for hero, promotions, menu, restaurant locator and franchise, all built on the brand purple and yellow."
+  },
+  "outcome": {
+    "fr": "Cinq blocs réutilisables, quatre couleurs et une grille de 8 pt, livrés en fichiers Figma prêts pour les développeurs. Une nouvelle promotion ne change que le contenu.",
+    "en": "Five reusable blocks, four colors and an 8 pt grid, delivered as developer-ready Figma files. A new promotion only changes the content."
+  },
+  "figures": [
+    {
+      "figure": "5",
+      "label": {
+        "fr": "blocs réutilisables",
+        "en": "reusable blocks"
+      }
+    },
+    {
+      "figure": "4",
+      "label": {
+        "fr": "couleurs",
+        "en": "colors"
+      }
+    },
+    {
+      "figure": "8 pt",
+      "label": {
+        "fr": "de grille",
+        "en": "grid"
+      }
+    }
+  ],
+  "credits": {
+    "fr": "IKONIQ",
+    "en": "IKONIQ"
+  },
+  "order": 8
+}

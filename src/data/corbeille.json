@@ -1,0 +1,64 @@
+{
+  "ideas": [
+    {
+      "name": {
+        "fr": "logo_final_v12_VRAIMENT_final.ai",
+        "en": "logo_final_v12_REALLY_final.ai"
+      },
+      "reason": {
+        "fr": "La v13 est arrivée dix minutes plus tard.",
+        "en": "v13 landed ten minutes later."
+      }
+    },
+    {
+      "name": {
+        "fr": "« Tu peux agrandir le logo ? »",
+        "en": "\"Can you make the logo bigger?\""
+      },
+      "reason": {
+        "fr": "Le logo allait bien. C'est la hiérarchie qui criait.",
+        "en": "The logo was fine. The hierarchy was screaming."
+      }
+    },
+    {
+      "name": {
+        "fr": "comic_sans_mais_en_gras.fig",
+        "en": "comic_sans_but_bold.fig"
+      },
+      "reason": {
+        "fr": "Même en gras. Surtout en gras.",
+        "en": "Even in bold. Especially in bold."
+      }
+    },
+    {
+      "name": {
+        "fr": "lorem_ipsum_en_prod.html",
+        "en": "lorem_ipsum_in_prod.html"
+      },
+      "reason": {
+        "fr": "Le latin a surpris les clients. Le designer aussi.",
+        "en": "The Latin surprised the clients. The designer too."
+      }
+    },
+    {
+      "name": {
+        "fr": "« Un petit site, 5 minutes »",
+        "en": "\"A tiny website, 5 minutes\""
+      },
+      "reason": {
+        "fr": "Cinq minutes, puis trois semaines.",
+        "en": "Five minutes, then three weeks."
+      }
+    },
+    {
+      "name": {
+        "fr": "Calque 47 copie 3 copie.psd",
+        "en": "Layer 47 copy 3 copy.psd"
+      },
+      "reason": {
+        "fr": "Personne ne sait ce que contient ce calque. Personne.",
+        "en": "Nobody knows what is on this layer. Nobody."
+      }
+    }
+  ]
+}

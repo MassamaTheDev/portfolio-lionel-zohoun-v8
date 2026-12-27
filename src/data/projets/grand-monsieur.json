@@ -1,0 +1,52 @@
+{
+  "title": "Grand Monsieur",
+  "visible": true,
+  "folder": "Ikoniq",
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/grand-monsieur-1.webp",
+      "alt": {
+        "fr": "Grand Monsieur, application 1",
+        "en": "Grand Monsieur, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/grand-monsieur-2.webp",
+      "alt": {
+        "fr": "Grand Monsieur, application 2",
+        "en": "Grand Monsieur, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/grand-monsieur-planche.webp",
+      "alt": {
+        "fr": "Grand Monsieur, planche complète",
+        "en": "Grand Monsieur, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Grand Monsieur",
+    "en": "Grand Monsieur"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "IKONIQ Ltd",
+    "en": "IKONIQ Ltd"
+  },
+  "order": 18
+}

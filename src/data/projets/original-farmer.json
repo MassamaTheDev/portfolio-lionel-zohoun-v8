@@ -1,0 +1,59 @@
+{
+  "title": "Original Farmer",
+  "visible": true,
+  "flags": [
+    "art",
+    "feed"
+  ],
+  "tags": [
+    "freelance"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/original-farmer-1.webp",
+      "alt": {
+        "fr": "Original Farmer, visuel 1",
+        "en": "Original Farmer, visual 1"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "Un feed reconnaissable d'un coup d'œil, avec des templates réutilisables pour la prochaine promotion.",
+    "en": "A feed you recognize at a glance, with templates that can be reused for the next promotion."
+  },
+  "client": {
+    "fr": "Original Farmer",
+    "en": "Original Farmer"
+  },
+  "role": {
+    "fr": "Graphiste, direction artistique",
+    "en": "Graphic designer, art direction"
+  },
+  "stack": [
+    "Photoshop",
+    "Illustrator",
+    "Midjourney"
+  ],
+  "challenge": {
+    "fr": "Des marques de fast-food présentes sur les mêmes plateformes, chacune avec son propre ton, et qui doivent rester clairement distinctes les unes des autres.",
+    "en": "Fast-food brands posting on the same platforms, each with its own tone, and needing to stay clearly distinct from one another."
+  },
+  "message": {
+    "fr": "La marque se reconnaît avant que le prix se lise.",
+    "en": "You know the brand before you read the price."
+  },
+  "solution": {
+    "fr": "Un univers de couleurs et une logique de mise en page par marque : images centrées sur le produit, textes courts et percutants, et un badge récurrent de prix ou d'offre.",
+    "en": "One color world and one layout logic per brand: product-first images, short punchy copy and a recurring price or offer badge."
+  },
+  "outcome": {
+    "fr": "Un feed reconnaissable pour chaque marque, avec des templates réutilisables pour la prochaine promotion.",
+    "en": "A recognizable feed for each brand, with templates that can be reused for the next promotion."
+  },
+  "credits": {
+    "fr": "Freelance",
+    "en": "Freelance"
+  },
+  "order": 13
+}

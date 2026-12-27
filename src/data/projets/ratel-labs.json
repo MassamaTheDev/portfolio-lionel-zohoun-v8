@@ -1,0 +1,49 @@
+{
+  "title": "Ratel Labs",
+  "visible": true,
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/ratel-labs-1.webp",
+      "alt": {
+        "fr": "Ratel Labs, application 1",
+        "en": "Ratel Labs, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/ratel-labs-2.webp",
+      "alt": {
+        "fr": "Ratel Labs, application 2",
+        "en": "Ratel Labs, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/ratel-labs-planche.webp",
+      "alt": {
+        "fr": "Ratel Labs, planche complète",
+        "en": "Ratel Labs, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Ratel Labs",
+    "en": "Ratel Labs"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "Freelance et en poste",
+    "en": "Freelance and in-house"
+  },
+  "order": 22
+}

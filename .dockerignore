@@ -1,0 +1,8 @@
+node_modules
+server/node_modules
+dist
+apercu
+.prerender
+.git
+.env
+messages.jsonl

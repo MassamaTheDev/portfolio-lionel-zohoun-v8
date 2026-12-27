@@ -1,0 +1,230 @@
+{
+  "flags": [
+    {
+      "id": "logo",
+      "label": {
+        "fr": "Logo design",
+        "en": "Logo design"
+      }
+    },
+    {
+      "id": "identity",
+      "label": {
+        "fr": "Visual identity",
+        "en": "Visual identity"
+      }
+    },
+    {
+      "id": "branding",
+      "label": {
+        "fr": "Branding",
+        "en": "Branding"
+      }
+    },
+    {
+      "id": "art",
+      "label": {
+        "fr": "Art direction",
+        "en": "Art direction"
+      }
+    },
+    {
+      "id": "creative",
+      "label": {
+        "fr": "Creative direction",
+        "en": "Creative direction"
+      }
+    },
+    {
+      "id": "coding",
+      "label": {
+        "fr": "Coding",
+        "en": "Coding"
+      }
+    },
+    {
+      "id": "mobile",
+      "label": {
+        "fr": "Mobile app",
+        "en": "Mobile app"
+      }
+    },
+    {
+      "id": "web",
+      "label": {
+        "fr": "Web design",
+        "en": "Web design"
+      }
+    },
+    {
+      "id": "ux",
+      "label": {
+        "fr": "UX design",
+        "en": "UX design"
+      }
+    },
+    {
+      "id": "product",
+      "label": {
+        "fr": "Product design",
+        "en": "Product design"
+      }
+    },
+    {
+      "id": "feed",
+      "label": {
+        "fr": "Feed design",
+        "en": "Feed design"
+      }
+    },
+    {
+      "id": "video",
+      "label": {
+        "fr": "Video editing",
+        "en": "Video editing"
+      }
+    },
+    {
+      "id": "motion",
+      "label": {
+        "fr": "Motion graphics",
+        "en": "Motion graphics"
+      }
+    },
+    {
+      "id": "photo",
+      "label": {
+        "fr": "Photo editing",
+        "en": "Photo editing"
+      }
+    },
+    {
+      "id": "ai",
+      "label": {
+        "fr": "AI content",
+        "en": "AI content"
+      }
+    }
+  ],
+  "types": [
+    {
+      "id": "logofolio",
+      "label": {
+        "fr": "Logofolio",
+        "en": "Logofolio"
+      },
+      "flags": [
+        "logo"
+      ]
+    },
+    {
+      "id": "brand",
+      "label": {
+        "fr": "Brand design",
+        "en": "Brand design"
+      },
+      "flags": [
+        "identity",
+        "branding"
+      ]
+    },
+    {
+      "id": "uiux",
+      "label": {
+        "fr": "UX/UI design",
+        "en": "UX/UI design"
+      },
+      "flags": [
+        "web",
+        "mobile",
+        "ux",
+        "product"
+      ]
+    },
+    {
+      "id": "code",
+      "label": {
+        "fr": "Code bender",
+        "en": "Code bender"
+      },
+      "flags": [
+        "coding"
+      ]
+    },
+    {
+      "id": "creative",
+      "label": {
+        "fr": "Creative direction",
+        "en": "Creative direction"
+      },
+      "flags": [
+        "art",
+        "creative"
+      ]
+    },
+    {
+      "id": "social",
+      "label": {
+        "fr": "Social feed design",
+        "en": "Social feed design"
+      },
+      "flags": [
+        "feed"
+      ]
+    },
+    {
+      "id": "ai",
+      "label": {
+        "fr": "AI content",
+        "en": "AI content"
+      },
+      "flags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "motion",
+      "label": {
+        "fr": "Motion & videos",
+        "en": "Motion & videos"
+      },
+      "flags": [
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "id": "photofolio",
+      "label": {
+        "fr": "Photofolio",
+        "en": "Photofolio"
+      },
+      "flags": [
+        "photo"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": "freelance",
+      "label": {
+        "fr": "freelance",
+        "en": "freelance"
+      }
+    },
+    {
+      "id": "exploration",
+      "label": {
+        "fr": "skill exploration",
+        "en": "skill exploration"
+      }
+    },
+    {
+      "id": "collab",
+      "label": {
+        "fr": "na collabo",
+        "en": "na collabo"
+      }
+    }
+  ]
+}

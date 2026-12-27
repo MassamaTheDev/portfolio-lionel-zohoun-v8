@@ -1,0 +1,27 @@
+{
+  "title": "Alkebulan Feed design",
+  "visible": true,
+  "folder": "Alkebulan Studios 55",
+  "flags": [
+    "feed"
+  ],
+  "tags": [
+    "freelance"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/a-venir.webp",
+      "alt": {
+        "fr": "Visuels à venir",
+        "en": "Visuals coming soon"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Alkebulan Studios 55",
+    "en": "Alkebulan Studios 55"
+  },
+  "year": "2023",
+  "order": 6
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Integral Corp",
+  "visible": true,
+  "folder": "Ikoniq",
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/integral-corp-1.webp",
+      "alt": {
+        "fr": "Integral Corp, application 1",
+        "en": "Integral Corp, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/integral-corp-2.webp",
+      "alt": {
+        "fr": "Integral Corp, application 2",
+        "en": "Integral Corp, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/integral-corp-planche.webp",
+      "alt": {
+        "fr": "Integral Corp, planche complète",
+        "en": "Integral Corp, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Integral Corp",
+    "en": "Integral Corp"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "IKONIQ Ltd",
+    "en": "IKONIQ Ltd"
+  },
+  "order": 17
+}

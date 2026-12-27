@@ -1,0 +1,19 @@
+{
+  "title": "Ekor Ti Paa",
+  "visible": true,
+  "flags": [
+    "creative"
+  ],
+  "tags": [],
+  "desk": true,
+  "previews": [
+    {
+      "image": "/src/assets/photos/ekor-ti-paa.webp",
+      "alt": {
+        "fr": "Ekor Ti Paa, lettrage graffiti et danseur",
+        "en": "Ekor Ti Paa, graffiti lettering and dancer"
+      }
+    }
+  ],
+  "order": 3
+}

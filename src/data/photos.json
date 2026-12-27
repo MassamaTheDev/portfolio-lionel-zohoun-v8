@@ -1,0 +1,125 @@
+{
+  "photos": [
+    {
+      "image": "/src/assets/photos/vibe-metro.webp",
+      "alt": {
+        "fr": "Vibe Nation, affiche dans le métro",
+        "en": "Vibe Nation, poster in the metro"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vn-billboard.webp",
+      "alt": {
+        "fr": "VN Agency, panneau Strategy meets the street",
+        "en": "VN Agency, Strategy meets the street billboard"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vibe-feed.webp",
+      "alt": {
+        "fr": "Vibe Nation, feed et stories Instagram",
+        "en": "Vibe Nation, Instagram feed and stories"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/enjoy-campagnes.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, campagnes sociales et print",
+        "en": "Enjoy Tacos, social and print campaigns"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vn-kit.webp",
+      "alt": {
+        "fr": "VN Agency, papeterie complète",
+        "en": "VN Agency, full stationery"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/logos.webp",
+      "alt": {
+        "fr": "Logofolio, douze logos",
+        "en": "Logofolio, twelve logos"
+      },
+      "whole": true,
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vibe-posts.webp",
+      "alt": {
+        "fr": "Vibe Nation, posts Instagram",
+        "en": "Vibe Nation, Instagram posts"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/winkrt.webp",
+      "alt": {
+        "fr": "WinKRT, écrans du jeu mobile",
+        "en": "WinKRT, mobile game screens"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vibe-cartes.webp",
+      "alt": {
+        "fr": "Vibe Nation, cartes de visite",
+        "en": "Vibe Nation, business cards"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/enjoy-site.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, pages du site",
+        "en": "Enjoy Tacos, website pages"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vibe-logos.webp",
+      "alt": {
+        "fr": "Vibe Nation, VN Agency et VN Club, déclinaisons des logos",
+        "en": "Vibe Nation, VN Agency and VN Club, logo variations"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vn-polos.webp",
+      "alt": {
+        "fr": "Vibe Nation, polos brodés",
+        "en": "Vibe Nation, embroidered polo shirts"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vibe-membre.webp",
+      "alt": {
+        "fr": "Vibe Nation Club, carte de membre",
+        "en": "Vibe Nation Club, membership card"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vibe-flyer.webp",
+      "alt": {
+        "fr": "Vibe Nation Club, flyer The Inner Circle",
+        "en": "Vibe Nation Club, The Inner Circle flyer"
+      },
+      "visible": true
+    },
+    {
+      "image": "/src/assets/photos/vibe-tshirt.webp",
+      "alt": {
+        "fr": "Vibe Nation, t-shirts",
+        "en": "Vibe Nation, t-shirts"
+      },
+      "visible": true
+    }
+  ]
+}

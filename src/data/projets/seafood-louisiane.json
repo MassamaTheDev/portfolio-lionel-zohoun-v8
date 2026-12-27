@@ -1,0 +1,87 @@
+{
+  "title": "Seafood Louisiane",
+  "visible": true,
+  "flags": [
+    "art",
+    "feed",
+    "ai"
+  ],
+  "tags": [
+    "freelance"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/seafood-1.webp",
+      "alt": {
+        "fr": "Seafood Louisiane, visuel 1",
+        "en": "Seafood Louisiane, visual 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/seafood-2.webp",
+      "alt": {
+        "fr": "Seafood Louisiane, visuel 2",
+        "en": "Seafood Louisiane, visual 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/seafood-3.webp",
+      "alt": {
+        "fr": "Seafood Louisiane, visuel 3",
+        "en": "Seafood Louisiane, visual 3"
+      }
+    },
+    {
+      "image": "/src/assets/photos/seafood-4.webp",
+      "alt": {
+        "fr": "Seafood Louisiane, visuel 4",
+        "en": "Seafood Louisiane, visual 4"
+      }
+    },
+    {
+      "image": "/src/assets/photos/seafood-5.webp",
+      "alt": {
+        "fr": "Seafood Louisiane, visuel 5",
+        "en": "Seafood Louisiane, visual 5"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "La présence visuelle complète d'un restaurant de fruits de mer qui se lance dans le digital.",
+    "en": "The complete visual presence of a seafood restaurant entering digital."
+  },
+  "client": {
+    "fr": "Seafood Louisiane",
+    "en": "Seafood Louisiane"
+  },
+  "role": {
+    "fr": "Direction artistique, prompt design",
+    "en": "Art direction, prompt design"
+  },
+  "stack": [
+    "Nano Banana",
+    "Midjourney"
+  ],
+  "challenge": {
+    "fr": "Je n'avais que la carte du menu et quelques photos éparses.\n\nLes clients n'avaient pas les moyens de payer un shooting photo professionnel pour leur menu.",
+    "en": "All I had was the menu card and a few scattered photos.\n\nThe clients could not afford a professional photo shoot for their menu."
+  },
+  "message": {
+    "fr": "Un petit budget n'empêche pas un plat de donner faim.",
+    "en": "A small budget can still make a dish look good enough to crave."
+  },
+  "solution": {
+    "fr": "Une direction de photographie culinaire générée, alignée sur le positionnement premium de la marque, appliquée à tout le menu.",
+    "en": "Generated food photography direction, aligned with the brand's premium positioning, applied to the whole menu."
+  },
+  "outcome": {
+    "fr": "Un ensemble de plats cohérents et appétissants, prêt pour les menus et les réseaux sociaux, produit sans shooting photo.",
+    "en": "A coherent, appetizing set of dishes, ready for menus and social media, produced without a photo shoot."
+  },
+  "credits": {
+    "fr": "Freelance",
+    "en": "Freelance"
+  },
+  "order": 15
+}

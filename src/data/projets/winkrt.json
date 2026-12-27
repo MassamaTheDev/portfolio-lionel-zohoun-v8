@@ -1,0 +1,56 @@
+{
+  "title": "WinKRT",
+  "visible": true,
+  "flags": [
+    "mobile",
+    "ux"
+  ],
+  "tags": [],
+  "desk": true,
+  "previews": [
+    {
+      "image": "/src/assets/photos/winkrt.webp",
+      "alt": {
+        "fr": "WinKRT, écrans du jeu mobile",
+        "en": "WinKRT, mobile game screens"
+      }
+    },
+    {
+      "image": "/src/assets/photos/winkrt-app.webp",
+      "alt": {
+        "fr": "WinKRT, icône de l'application",
+        "en": "WinKRT, app icon"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "Un prototype d'application mobile construit sur un design system.",
+    "en": "A mobile app prototype built on a design system."
+  },
+  "client": {
+    "fr": "WinKRT",
+    "en": "WinKRT"
+  },
+  "role": {
+    "fr": "UI Designer",
+    "en": "UI Designer"
+  },
+  "stack": [
+    "Illustrator",
+    "Photoshop",
+    "Figma"
+  ],
+  "challenge": {
+    "fr": "Concevoir toute l'interface d'un jeu mobile, des wireframes au prototype.\n\nRendre les mécaniques de jeu lisibles avant d'avoir expliqué une seule règle.",
+    "en": "Design the full interface of a mobile game, from wireframes to prototype.\n\nMake the game mechanics readable before a single rule is explained."
+  },
+  "solution": {
+    "fr": "J'ai conçu l'UI complète de la plateforme et construit son langage visuel.",
+    "en": "I designed the full platform UI and built its visual language."
+  },
+  "outcome": {
+    "fr": "Un système visuel qui parle à un public jeune et culturellement engagé, sans sacrifier la clarté de navigation.",
+    "en": "A visual system that speaks to a culturally engaged young audience without sacrificing navigation clarity."
+  },
+  "order": 2
+}

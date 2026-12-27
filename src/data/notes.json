@@ -1,0 +1,493 @@
+{
+  "notes": [
+    {
+      "title": {
+        "fr": "Derrière le visuel",
+        "en": "Behind the visual"
+      },
+      "excerpt": {
+        "fr": "Je pars du message, pas de l'outil",
+        "en": "I start from the message"
+      },
+      "visible": true,
+      "use": "",
+      "body": [
+        {
+          "fr": "Je pars du message, pas de l'outil : comprendre un brief jusqu'à ce qu'il devienne un langage visuel auquel les gens réagissent vraiment.",
+          "en": "I start from the message, not the tool: understanding a brief until it becomes a visual language people truly react to."
+        },
+        {
+          "fr": "Diriger une identité, prototyper une interface ou livrer le front-end : pour moi, design et exécution forment une seule chaîne, pas des étapes séparées.",
+          "en": "Directing a brand identity, prototyping an interface or shipping the front-end: I treat design and execution as one continuous pipeline, not separate stages."
+        },
+        {
+          "fr": "Ce qui me motive, c'est le moment où un brief devient quelque chose avec quoi les gens se connectent.",
+          "en": "What drives me is the moment a brief becomes something people connect with."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Ce que je fais",
+        "en": "What I do"
+      },
+      "excerpt": {
+        "fr": "Services",
+        "en": "Services"
+      },
+      "visible": true,
+      "use": "services",
+      "groups": [
+        {
+          "title": {
+            "fr": "UI / UX",
+            "en": "UI / UX"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Design UI et web",
+                "en": "UI and web design"
+              }
+            },
+            {
+              "text": {
+                "fr": "Wireframes et parcours UX",
+                "en": "Wireframing and UX flows"
+              }
+            },
+            {
+              "text": {
+                "fr": "Design systems et composants",
+                "en": "Design systems and components"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Branding",
+            "en": "Branding"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Systèmes d'identité visuelle",
+                "en": "Visual identity systems"
+              }
+            },
+            {
+              "text": {
+                "fr": "Direction créative",
+                "en": "Creative direction"
+              }
+            },
+            {
+              "text": {
+                "fr": "Storytelling visuel",
+                "en": "Visual storytelling"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Design-to-code",
+            "en": "Design-to-code"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Du fichier Figma au front-end",
+                "en": "From Figma file to front-end"
+              }
+            },
+            {
+              "text": {
+                "fr": "React, HTML, CSS, JavaScript",
+                "en": "React, HTML, CSS, JavaScript"
+              }
+            },
+            {
+              "text": {
+                "fr": "Framer et WordPress",
+                "en": "Framer and WordPress"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Print et contenu",
+            "en": "Print and content"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Créations digitales, print et packaging",
+                "en": "Digital, print and packaging artwork"
+              }
+            },
+            {
+              "text": {
+                "fr": "Montage vidéo",
+                "en": "Video editing"
+              }
+            },
+            {
+              "text": {
+                "fr": "Animation 2D",
+                "en": "2D animation"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Workflow augmenté par l'IA",
+            "en": "AI-augmented workflow"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Direction artistique et prompt design",
+                "en": "Art direction and prompt design"
+              }
+            },
+            {
+              "text": {
+                "fr": "Gemini, Perplexity, Midjourney, Ideogram",
+                "en": "Gemini, Perplexity, Midjourney, Ideogram"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Parcours d'apprentissage",
+        "en": "Learning journey"
+      },
+      "excerpt": {
+        "fr": "Formation et certifications",
+        "en": "Education and credentials"
+      },
+      "visible": true,
+      "use": "studies",
+      "groups": [
+        {
+          "title": {
+            "fr": "Formation",
+            "en": "Education"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Conception design UI, formation continue",
+                "en": "UI design program, continuing education"
+              },
+              "detail": {
+                "fr": "GOBELINS Paris, 2026-2027",
+                "en": "GOBELINS Paris, 2026-2027"
+              },
+              "ongoing": true
+            },
+            {
+              "text": {
+                "fr": "Master 1, direction artistique en motion design",
+                "en": "Master's, art direction in motion design"
+              },
+              "detail": {
+                "fr": "GOBELINS Paris, 2025-2026",
+                "en": "GOBELINS Paris, 2025-2026"
+              }
+            },
+            {
+              "text": {
+                "fr": "Bachelor, marketing et communication (RNCP 6)",
+                "en": "Bachelor's, marketing and communication (RNCP level 6)"
+              },
+              "detail": {
+                "fr": "Digital College, 2024-2025",
+                "en": "Digital College, 2024-2025"
+              }
+            },
+            {
+              "text": {
+                "fr": "Licence pro, système d'information et logiciels",
+                "en": "Professional bachelor's, software development"
+              },
+              "detail": {
+                "fr": "Pigier Bénin, 2018-2021",
+                "en": "Pigier Benin, 2018-2021"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Certifications",
+            "en": "Certifications"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Meta Front-End Developer, React",
+                "en": "Meta Front-End Developer, React"
+              },
+              "detail": {
+                "fr": "En cours",
+                "en": "In progress"
+              },
+              "ongoing": true
+            },
+            {
+              "text": {
+                "fr": "UX/UI Design, EIG",
+                "en": "UX/UI Design, EIG"
+              },
+              "detail": {
+                "fr": "2023",
+                "en": "2023"
+              }
+            },
+            {
+              "text": {
+                "fr": "DELF B2",
+                "en": "DELF B2"
+              },
+              "detail": {
+                "fr": "87/100",
+                "en": "87/100"
+              }
+            },
+            {
+              "text": {
+                "fr": "TOEIC B2",
+                "en": "TOEIC B2"
+              },
+              "detail": {
+                "fr": "875/990",
+                "en": "875/990"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Expériences",
+        "en": "Experiences"
+      },
+      "excerpt": {
+        "fr": "IKONIQ, TMA Crush, NOVO Image",
+        "en": "IKONIQ, TMA Crush, NOVO Image"
+      },
+      "visible": true,
+      "use": "jobs",
+      "groups": [
+        {
+          "entries": [
+            {
+              "text": {
+                "fr": "Directeur artistique, IKONIQ",
+                "en": "Art Director, IKONIQ"
+              },
+              "detail": {
+                "fr": "Janvier 2025 à avril 2026",
+                "en": "January 2025 to April 2026"
+              },
+              "items": [
+                {
+                  "fr": "Direction artistique pour 6 clients (digital, print, social), du brief à la livraison",
+                  "en": "Art direction for 6 clients (digital, print, social), from brief to delivery"
+                },
+                {
+                  "fr": "8 identités de marque complètes : logo, guidelines et brand book",
+                  "en": "8 complete brand identities: logo, guidelines and brand book"
+                },
+                {
+                  "fr": "Lancement d'ECHONIQ, le média Instagram de l'agence, avec 4 formats éditoriaux",
+                  "en": "Launch of ECHONIQ, the agency's Instagram media, with 4 editorial formats"
+                },
+                {
+                  "fr": "Sites menés de la maquette Figma à la mise en ligne",
+                  "en": "Websites taken from Figma mockup to live site"
+                }
+              ]
+            },
+            {
+              "text": {
+                "fr": "Direction artistique et production de contenu, TMA Crush",
+                "en": "Art direction and content production, TMA Crush"
+              },
+              "detail": {
+                "fr": "Depuis décembre 2023, mission régulière",
+                "en": "Since December 2023, regular side mission"
+              },
+              "ongoing": true,
+              "items": [
+                {
+                  "fr": "Identité visuelle et marque personnelle d'un créateur de contenu, depuis zéro",
+                  "en": "Visual identity and personal brand of a content creator, from scratch"
+                },
+                {
+                  "fr": "Coordination de la production multimédia mensuelle et de son flux de validation",
+                  "en": "Coordination of the monthly multimedia production and its validation workflow"
+                }
+              ]
+            },
+            {
+              "text": {
+                "fr": "Lead Designer, Alkebulan Studios 55",
+                "en": "Lead Designer, Alkebulan Studios 55"
+              },
+              "detail": {
+                "fr": "Juin à novembre 2023, freelance, 6 semaines",
+                "en": "June to November 2023, freelance, 6 weeks"
+              },
+              "items": [
+                {
+                  "fr": "Identité visuelle et stratégie de marque d'un projet premium, de A à Z",
+                  "en": "Visual identity and brand strategy of a premium project, end to end"
+                },
+                {
+                  "fr": "Plus de 10 maquettes numériques et physiques pour la présentation client",
+                  "en": "10+ digital and physical mockups for the client presentation"
+                }
+              ]
+            },
+            {
+              "text": {
+                "fr": "Brand Designer, puis Responsable infographie, NOVO Image",
+                "en": "Brand Designer, then Chief Infographer, NOVO Image"
+              },
+              "detail": {
+                "fr": "Octobre 2022 à novembre 2023",
+                "en": "October 2022 to November 2023"
+              },
+              "items": [
+                {
+                  "fr": "Promu en moins de 6 mois après une refonte complète de l'identité",
+                  "en": "Promoted in under 6 months after a full identity overhaul"
+                },
+                {
+                  "fr": "Graphismes et animations pour 4 émissions de télévision, équipe de 3 sur l'émission phare",
+                  "en": "Graphics and motion for 4 TV shows, team of 3 on the flagship show"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Avant",
+            "en": "Earlier"
+          },
+          "entries": [
+            {
+              "text": {
+                "fr": "Designer graphique, UNRAIL Studios",
+                "en": "Graphic Designer, UNRAIL Studios"
+              },
+              "detail": {
+                "fr": "Février à juillet 2022",
+                "en": "February to July 2022"
+              }
+            },
+            {
+              "text": {
+                "fr": "Développeur front-end, RINTIO",
+                "en": "Front-End Developer, RINTIO"
+              },
+              "detail": {
+                "fr": "Mars à juillet 2021",
+                "en": "March to July 2021"
+              }
+            },
+            {
+              "text": {
+                "fr": "Développeur junior et formateur, GATEWAY Vision-Plus",
+                "en": "Junior Developer and Trainer, GATEWAY Vision-Plus"
+              },
+              "detail": {
+                "fr": "Juillet à octobre 2020",
+                "en": "July to October 2020"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Soft skills",
+        "en": "Soft skills"
+      },
+      "excerpt": {
+        "fr": "En équipe, au quotidien",
+        "en": "In a team, day to day"
+      },
+      "visible": true,
+      "use": "skills",
+      "groups": [
+        {
+          "entries": [
+            {
+              "text": {
+                "fr": "Pensée créative",
+                "en": "Creative thinking"
+              },
+              "detail": {
+                "fr": "Je pars du message avant d'ouvrir l'outil.",
+                "en": "I work backwards from the message before opening the tool."
+              }
+            },
+            {
+              "text": {
+                "fr": "Cadrage de projet",
+                "en": "Project sketching"
+              },
+              "detail": {
+                "fr": "Je tiens toute la chaîne de production.",
+                "en": "I own the pipeline."
+              }
+            },
+            {
+              "text": {
+                "fr": "Résolution de problèmes",
+                "en": "Problem solving"
+              },
+              "detail": {
+                "fr": "Je commence par comprendre.",
+                "en": "I need to understand first."
+              }
+            },
+            {
+              "text": {
+                "fr": "Travail d'équipe",
+                "en": "Effective teamwork"
+              },
+              "detail": {
+                "fr": "Je structure les validations pour des retours rapides et décisifs.",
+                "en": "I structure validation cycles so review is fast and decisive."
+              }
+            },
+            {
+              "text": {
+                "fr": "Apprentissage rapide",
+                "en": "Fast learner"
+              },
+              "detail": {
+                "fr": "Branding et workflow IA appris sur le terrain, en moins de 12 mois.",
+                "en": "Picked up branding and AI workflow on the job within 12 months."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

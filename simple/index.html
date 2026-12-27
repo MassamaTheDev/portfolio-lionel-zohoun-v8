@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr" data-tone="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/webp" href="/src/assets/icons/about.webp" />
+    <title>Lionel Zohoun, designer UI/produit à Paris : projets, parcours et contact</title>
+    <meta name="description" content="Le portfolio de Lionel Zohoun sur une page : projets de design UI et d'identité visuelle, parcours, formation à GOBELINS Paris, services et contact." />
+    <!--partage-->
+    <script>
+      // Avant l'affichage : le thème déjà choisi par le visiteur, sans éclair blanc.
+      try { document.documentElement.dataset.tone = localStorage.getItem('tone') || 'light' } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--contenu--></div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

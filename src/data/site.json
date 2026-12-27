@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "desktop": {
+      "title": "Lionel Zohoun, UI/Product Designer & Art Director",
+      "description": "Portfolio de Lionel Zohoun, UI/Product Designer et directeur artistique à Paris : design UI, identité visuelle, direction artistique et design-to-code."
+    },
+    "simple": {
+      "title": "Lionel Zohoun, designer UI/produit à Paris : projets, parcours et contact",
+      "description": "Le portfolio de Lionel Zohoun sur une page : projets de design UI et d'identité visuelle, parcours, formation à GOBELINS Paris, services et contact."
+    },
+    "image": "/partage.jpg"
+  },
+  "rows": [
+    {
+      "label": {
+        "fr": "Maquette",
+        "en": "Design"
+      },
+      "value": "Figma"
+    },
+    {
+      "label": {
+        "fr": "Interface",
+        "en": "Interface"
+      },
+      "value": "React 19, TypeScript"
+    },
+    {
+      "label": {
+        "fr": "Styles",
+        "en": "Styles"
+      },
+      "value": "Tailwind CSS 4"
+    },
+    {
+      "label": {
+        "fr": "Animations",
+        "en": "Motion"
+      },
+      "value": "Motion"
+    },
+    {
+      "label": {
+        "fr": "Chute du chargement",
+        "en": "Loading fall"
+      },
+      "value": "Matter.js"
+    },
+    {
+      "label": {
+        "fr": "Effet génie",
+        "en": "Genie effect"
+      },
+      "value": "WebGL, OGL"
+    },
+    {
+      "label": {
+        "fr": "Contenus",
+        "en": "Content"
+      },
+      "value": "Sveltia CMS"
+    },
+    {
+      "label": {
+        "fr": "Polices",
+        "en": "Typefaces"
+      },
+      "value": "Inter, JetBrains Mono"
+    }
+  ],
+  "text": {
+    "fr": "Tout part d'une idée : un portfolio qu'on fouille comme un ordinateur. Dessiné dans Figma, puis construit en React, sans modèle de site.",
+    "en": "It all starts with one idea: a portfolio you explore like a computer. Designed in Figma, then built in React, no site template."
+  }
+}

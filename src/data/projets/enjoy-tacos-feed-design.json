@@ -1,0 +1,95 @@
+{
+  "title": "Enjoy Tacos Feed design",
+  "visible": true,
+  "folder": "Enjoy Tacos",
+  "flags": [
+    "art",
+    "feed"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/enjoy-feed-1.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, visuel 1",
+        "en": "Enjoy Tacos, visual 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/enjoy-feed-2.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, visuel 2",
+        "en": "Enjoy Tacos, visual 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/enjoy-feed-3.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, visuel 3",
+        "en": "Enjoy Tacos, visual 3"
+      }
+    },
+    {
+      "image": "/src/assets/photos/enjoy-feed-4.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, visuel 4",
+        "en": "Enjoy Tacos, visual 4"
+      }
+    },
+    {
+      "image": "/src/assets/photos/enjoy-feed-5.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, visuel 5",
+        "en": "Enjoy Tacos, visual 5"
+      }
+    },
+    {
+      "image": "/src/assets/photos/enjoy-feed-6.webp",
+      "alt": {
+        "fr": "Enjoy Tacos, visuel 6",
+        "en": "Enjoy Tacos, visual 6"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "Une présence soutenue sur les réseaux sociaux et un système de campagnes print pour l'une des grandes chaînes de fast-food de France.",
+    "en": "A sustained social media presence and print campaign system for one of France's leading fast-food chains."
+  },
+  "client": {
+    "fr": "Enjoy Tacos, France, chaîne multi-sites",
+    "en": "Enjoy Tacos, France, multi-location chain"
+  },
+  "role": {
+    "fr": "Graphiste, direction artistique",
+    "en": "Graphic designer, art direction"
+  },
+  "stack": [
+    "Photoshop",
+    "Illustrator",
+    "Midjourney"
+  ],
+  "challenge": {
+    "fr": "Un calendrier promotionnel chargé (offres, nouveaux produits, événements locaux) sur une identité violet et jaune qui devait rester percutante et lisible sur chaque post.",
+    "en": "A heavy promotional calendar (offers, new products, local events) on a purple and yellow identity that had to stay loud and readable on every post."
+  },
+  "message": {
+    "fr": "La marque se reconnaît avant que le prix se lise.",
+    "en": "You know the brand before you read the price."
+  },
+  "solution": {
+    "fr": "Des templates de posts construits sur la palette de la marque : un produit héros, un badge de prix fixe et une zone de texte fixe, pour que l'offre se lise d'un coup d'œil.",
+    "en": "Post templates built on the brand palette: one hero product, a fixed price badge and a fixed text zone, so the offer reads at a glance."
+  },
+  "outcome": {
+    "fr": "Un feed lisible d'un coup d'œil, où chaque nouvelle offre reprend la même structure.",
+    "en": "A feed that reads at a glance, where every new offer follows the same structure."
+  },
+  "credits": {
+    "fr": "IKONIQ",
+    "en": "IKONIQ"
+  },
+  "order": 9
+}

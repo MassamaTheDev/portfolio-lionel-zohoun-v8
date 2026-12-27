@@ -1,0 +1,52 @@
+{
+  "title": "Alterasup",
+  "visible": true,
+  "folder": "Ikoniq",
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/alterasup-1.webp",
+      "alt": {
+        "fr": "Alterasup, application 1",
+        "en": "Alterasup, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/alterasup-2.webp",
+      "alt": {
+        "fr": "Alterasup, application 2",
+        "en": "Alterasup, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/alterasup-planche.webp",
+      "alt": {
+        "fr": "Alterasup, planche complète",
+        "en": "Alterasup, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Alterasup",
+    "en": "Alterasup"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "IKONIQ Ltd",
+    "en": "IKONIQ Ltd"
+  },
+  "order": 20
+}

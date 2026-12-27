@@ -1,0 +1,139 @@
+{
+  "title": {
+    "fr": "Je pourrais être votre",
+    "en": "I could be your"
+  },
+  "roles": [
+    {
+      "fr": "Directeur artistique",
+      "en": "Art director"
+    },
+    {
+      "fr": "Développeur créatif",
+      "en": "Creative developer"
+    },
+    {
+      "fr": "Designer multidisciplinaire",
+      "en": "Multidisciplinary designer"
+    },
+    {
+      "fr": "Seigneur des chats",
+      "en": "Cat lord"
+    },
+    {
+      "fr": "Amoureux de la bouffe",
+      "en": "Food lover"
+    }
+  ],
+  "postit": {
+    "fr": "Je suis Lionel, UI & product designer béninois basé à Paris, avec un bagage de direction artistique. Je dessine des interfaces, je structure des design systems et je livre le front-end quand un projet en a besoin.",
+    "en": "I'm Lionel, a Beninese, Paris-based UI & product designer with an art direction background. I design interfaces, shape design systems, and ship the front-end when a project needs it."
+  },
+  "photo": {
+    "image": "/src/assets/photos/portrait.webp",
+    "alt": {
+      "fr": "Portrait de Lionel au téléphone, entouré de micros",
+      "en": "Portrait of Lionel on the phone, surrounded by handsets"
+    }
+  },
+  "facts": [
+    {
+      "figure": "4+",
+      "label": {
+        "fr": "ans d'expérience",
+        "en": "years of experience"
+      }
+    },
+    {
+      "figure": "15+",
+      "label": {
+        "fr": "projets réalisés",
+        "en": "projects done"
+      }
+    },
+    {
+      "figure": "48",
+      "label": {
+        "fr": "outils en main",
+        "en": "tools at hand"
+      }
+    }
+  ],
+  "now": [
+    {
+      "icon": "work",
+      "title": {
+        "fr": "Ouvert aux opportunités",
+        "en": "Open to work"
+      },
+      "text": {
+        "fr": "Design UI/UX, produit, design systems et direction artistique.",
+        "en": "UI/UX, product design, design systems and art direction."
+      }
+    },
+    {
+      "icon": "spark",
+      "title": {
+        "fr": "En formation Conception design UI",
+        "en": "Studying UI design"
+      },
+      "text": {
+        "fr": "GOBELINS Paris, 2026-2027.",
+        "en": "GOBELINS Paris, 2026-2027."
+      }
+    },
+    {
+      "icon": "pin",
+      "title": {
+        "fr": "Basé à Paris",
+        "en": "Based in Paris"
+      },
+      "text": {
+        "fr": "Français et anglais.",
+        "en": "French and English."
+      }
+    }
+  ],
+  "readme": {
+    "intro": {
+      "fr": "Designer UI / produit et directeur artistique. Je dessine la marque, je construis le système, je prépare le code.",
+      "en": "UI / product designer and art director. I design the brand, build the system and prep it for code."
+    },
+    "body": [
+      {
+        "fr": "Avec des diplômes en informatique, design graphique et marketing & communication, j'ai choisi de me spécialiser dans le design de produits à GOBELINS Paris, en me concentrant sur la direction artistique et les systèmes de design prêts à coder, avec le branding qui relie le tout.",
+        "en": "With degrees in computer science, graphic design and marketing & communication, I chose to specialise in product design at GOBELINS Paris, focusing on art direction and code-ready design systems, with branding tying it all together."
+      },
+      {
+        "fr": "J'aime travailler là où la direction artistique rencontre les design systems : une idée forte, puis des règles assez solides pour la faire tenir partout, du logo à l'écran, de la maquette Figma au site en ligne.",
+        "en": "I like working where art direction meets design systems: one strong idea, then rules solid enough to hold it everywhere, from the logo to the screen, from the Figma mockup to the live site."
+      },
+      {
+        "fr": "Ce qui m'attire le plus ? Les sites narratifs, ceux qui donnent la sensation de partir à l'aventure.",
+        "en": "What draws me most? Storytelling websites, the ones that feel like setting off on an adventure."
+      }
+    ],
+    "chips": [
+      {
+        "fr": "UI/UX",
+        "en": "UI/UX"
+      },
+      {
+        "fr": "Branding",
+        "en": "Branding"
+      },
+      {
+        "fr": "Design systems",
+        "en": "Design systems"
+      },
+      {
+        "fr": "Direction artistique",
+        "en": "Art direction"
+      },
+      {
+        "fr": "Front-end",
+        "en": "Front-end"
+      }
+    ]
+  }
+}

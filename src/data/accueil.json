@@ -1,0 +1,95 @@
+{
+  "portrait": {
+    "image": "/src/assets/photos/lionel.webp",
+    "alt": {
+      "fr": "Portrait de Lionel Zohoun, lunettes et cravate à motifs, en costume noir",
+      "en": "Portrait of Lionel Zohoun, glasses and patterned tie, in a black suit"
+    }
+  },
+  "avatar": "/src/assets/photos/lionel-tete.webp",
+  "job": "UI/Product Designer",
+  "falling": [
+    {
+      "fr": "UI/UX",
+      "en": "UI/UX"
+    },
+    {
+      "fr": "Branding",
+      "en": "Branding"
+    },
+    {
+      "fr": "Direction artistique",
+      "en": "Art direction"
+    },
+    {
+      "fr": "Design systems",
+      "en": "Design systems"
+    },
+    {
+      "fr": "Design-to-code",
+      "en": "Design-to-code"
+    }
+  ],
+  "status": {
+    "visible": true,
+    "label": "Open to work",
+    "text": {
+      "fr": "Je dessine la marque, je construis le système, je prépare le code.",
+      "en": "I design the brand, build the system and prep it for code."
+    },
+    "button": {
+      "fr": "Me confier un projet",
+      "en": "Bring me a project"
+    }
+  },
+  "notifications": [
+    {
+      "icon": "reminders",
+      "title": {
+        "fr": "Nouveau brief.",
+        "en": "New brief just dropped."
+      },
+      "text": {
+        "fr": "Prêt ? 3 autres idées en cours",
+        "en": "Are you ready? 3 more ideas in progress"
+      },
+      "action": {
+        "fr": "Écrire",
+        "en": "Reply"
+      },
+      "link": "contact"
+    },
+    {
+      "icon": "files",
+      "title": {
+        "fr": "Curriculum Vitae.pdf",
+        "en": "Curriculum Vitae.pdf"
+      },
+      "text": {
+        "fr": "Mon CV à jour",
+        "en": "My latest resume"
+      },
+      "action": {
+        "fr": "Ouvrir",
+        "en": "Open"
+      },
+      "link": "cv"
+    },
+    {
+      "icon": "files",
+      "title": {
+        "fr": "Portfolio_2026.pdf",
+        "en": "Portfolio_2026.pdf"
+      },
+      "text": {
+        "fr": "Études de cas complètes",
+        "en": "Full case studies"
+      },
+      "action": {
+        "fr": "Ouvrir",
+        "en": "Open"
+      },
+      "link": "portfolio"
+    }
+  ]
+}

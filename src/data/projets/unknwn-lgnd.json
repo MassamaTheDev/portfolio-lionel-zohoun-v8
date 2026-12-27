@@ -1,0 +1,51 @@
+{
+  "title": "Unknwn Lgnd",
+  "visible": true,
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/unknwn-lgnd-1.webp",
+      "alt": {
+        "fr": "Unknwn Lgnd, application 1",
+        "en": "Unknwn Lgnd, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/unknwn-lgnd-2.webp",
+      "alt": {
+        "fr": "Unknwn Lgnd, application 2",
+        "en": "Unknwn Lgnd, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/unknwn-lgnd-planche.webp",
+      "alt": {
+        "fr": "Unknwn Lgnd, planche complète",
+        "en": "Unknwn Lgnd, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Unknwn Lgnd",
+    "en": "Unknwn Lgnd"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "Unrail Studios",
+    "en": "Unrail Studios"
+  },
+  "order": 26
+}

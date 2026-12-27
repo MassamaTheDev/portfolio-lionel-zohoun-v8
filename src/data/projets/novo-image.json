@@ -1,0 +1,49 @@
+{
+  "title": "Novo Image",
+  "visible": true,
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/novo-image-1.webp",
+      "alt": {
+        "fr": "Novo Image, application 1",
+        "en": "Novo Image, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/novo-image-2.webp",
+      "alt": {
+        "fr": "Novo Image, application 2",
+        "en": "Novo Image, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/novo-image-planche.webp",
+      "alt": {
+        "fr": "Novo Image, planche complète",
+        "en": "Novo Image, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Novo Image",
+    "en": "Novo Image"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "Freelance et en poste",
+    "en": "Freelance and in-house"
+  },
+  "order": 25
+}

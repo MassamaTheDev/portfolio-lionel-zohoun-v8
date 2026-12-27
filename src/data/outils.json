@@ -1,0 +1,340 @@
+{
+  "tools": [
+    {
+      "name": "Illustrator",
+      "image": "/src/assets/icons/illustrator.webp",
+      "kind": "creative",
+      "main": true
+    },
+    {
+      "name": "Figma",
+      "image": "/src/assets/icons/figma.webp",
+      "kind": "creative",
+      "main": true
+    },
+    {
+      "name": "Framer",
+      "image": "/src/assets/icons/framer.webp",
+      "kind": "nocode",
+      "main": true
+    },
+    {
+      "name": "Photoshop",
+      "image": "/src/assets/icons/photoshop.webp",
+      "kind": "creative",
+      "main": true
+    },
+    {
+      "name": "VS Code",
+      "image": "/src/assets/icons/vscode.webp",
+      "kind": "dev",
+      "main": true
+    },
+    {
+      "name": "Notion",
+      "image": "/src/assets/icons/notion.webp",
+      "kind": "work",
+      "main": true
+    },
+    {
+      "name": "Claude",
+      "image": "/src/assets/icons/claude.webp",
+      "kind": "ai",
+      "main": true
+    },
+    {
+      "name": "Canva",
+      "image": "/src/assets/icons/canva.webp",
+      "kind": "creative",
+      "main": false
+    },
+    {
+      "name": "Lightroom",
+      "image": "/src/assets/icons/lightroom.webp",
+      "kind": "creative",
+      "main": false
+    },
+    {
+      "name": "InDesign",
+      "image": "/src/assets/icons/indesign.webp",
+      "kind": "creative",
+      "main": false
+    },
+    {
+      "name": "Xd",
+      "image": "/src/assets/icons/xd.webp",
+      "kind": "creative",
+      "main": false
+    },
+    {
+      "name": "Creative Cloud",
+      "image": "/src/assets/icons/creativecloud.webp",
+      "kind": "creative",
+      "main": false
+    },
+    {
+      "name": "Blender",
+      "image": "/src/assets/icons/blender.webp",
+      "kind": "creative",
+      "main": false
+    },
+    {
+      "name": "After Effects",
+      "image": "/src/assets/icons/aftereffects.webp",
+      "kind": "motion",
+      "main": false
+    },
+    {
+      "name": "Premiere Pro",
+      "image": "/src/assets/icons/premiere.webp",
+      "kind": "motion",
+      "main": false
+    },
+    {
+      "name": "Midjourney",
+      "image": "/src/assets/icons/midjourney.webp",
+      "kind": "ai",
+      "main": false
+    },
+    {
+      "name": "Gemini",
+      "image": "/src/assets/icons/gemini.webp",
+      "kind": "ai",
+      "main": false
+    },
+    {
+      "name": "Nano Banana",
+      "image": "/src/assets/icons/nanobanana.webp",
+      "kind": "ai",
+      "main": false
+    },
+    {
+      "name": "ChatGPT",
+      "image": "/src/assets/icons/chatgpt.webp",
+      "kind": "ai",
+      "main": false
+    },
+    {
+      "name": "Perplexity",
+      "image": "/src/assets/icons/perplexity.webp",
+      "kind": "ai",
+      "main": false
+    },
+    {
+      "name": "GitHub",
+      "image": "/src/assets/icons/github.webp",
+      "kind": "dev",
+      "main": false,
+      "href": "https://github.com/MassamaTheDev"
+    },
+    {
+      "name": "Git",
+      "image": "/src/assets/icons/git.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "HTML5",
+      "image": "/src/assets/icons/html5.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "CSS3",
+      "image": "/src/assets/icons/css3.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "JavaScript",
+      "image": "/src/assets/icons/javascript.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "TypeScript",
+      "image": "/src/assets/icons/typescript.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "React",
+      "image": "/src/assets/icons/react.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Next.js",
+      "image": "/src/assets/icons/nextjs.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Vue.js",
+      "image": "/src/assets/icons/vue.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Angular",
+      "image": "/src/assets/icons/angular.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Vite",
+      "image": "/src/assets/icons/vite.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Tailwind",
+      "image": "/src/assets/icons/tailwind.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Sass",
+      "image": "/src/assets/icons/sass.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Bootstrap",
+      "image": "/src/assets/icons/bootstrap.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Material UI",
+      "image": "/src/assets/icons/mui.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Node.js",
+      "image": "/src/assets/icons/nodejs.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "npm",
+      "image": "/src/assets/icons/npm.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "MySQL",
+      "image": "/src/assets/icons/mysql.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Docker",
+      "image": "/src/assets/icons/docker.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Vercel",
+      "image": "/src/assets/icons/vercel.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "Arduino",
+      "image": "/src/assets/icons/arduino.webp",
+      "kind": "dev",
+      "main": false
+    },
+    {
+      "name": "WordPress",
+      "image": "/src/assets/icons/wordpress.webp",
+      "kind": "nocode",
+      "main": false
+    },
+    {
+      "name": "Webflow",
+      "image": "/src/assets/icons/webflow.webp",
+      "kind": "nocode",
+      "main": false
+    },
+    {
+      "name": "Slack",
+      "image": "/src/assets/icons/slack.webp",
+      "kind": "work",
+      "main": false
+    },
+    {
+      "name": "Trello",
+      "image": "/src/assets/icons/trello.webp",
+      "kind": "work",
+      "main": false
+    },
+    {
+      "name": "Miro",
+      "image": "/src/assets/icons/miro.webp",
+      "kind": "work",
+      "main": false
+    },
+    {
+      "name": "Gmail",
+      "image": "/src/assets/icons/mail.webp",
+      "kind": "work",
+      "main": false,
+      "href": "mailto:lioneldzohoun@gmail.com"
+    },
+    {
+      "name": "Google Drive",
+      "image": "/src/assets/icons/drive.webp",
+      "kind": "work",
+      "main": false
+    },
+    {
+      "name": "Instagram",
+      "image": "/src/assets/icons/instagram.webp",
+      "kind": "social",
+      "main": false,
+      "href": "https://www.instagram.com/massam_art/"
+    },
+    {
+      "name": "LinkedIn",
+      "image": "/src/assets/icons/linkedin.webp",
+      "kind": "social",
+      "main": false,
+      "href": "https://www.linkedin.com/in/lionel-zohoun/"
+    },
+    {
+      "name": "Behance",
+      "image": "/src/assets/icons/behance.webp",
+      "kind": "social",
+      "main": false,
+      "href": "https://www.behance.net/lionelzohoun"
+    },
+    {
+      "name": "Pinterest",
+      "image": "/src/assets/icons/pinterest.webp",
+      "kind": "social",
+      "main": false,
+      "href": "https://www.pinterest.com/massama_/_profile/"
+    },
+    {
+      "name": "Discord",
+      "image": "/src/assets/icons/discord.webp",
+      "kind": "social",
+      "main": false
+    },
+    {
+      "name": "YouTube",
+      "image": "/src/assets/icons/youtube.webp",
+      "kind": "social",
+      "main": false
+    },
+    {
+      "name": "Spotify",
+      "image": "/src/assets/icons/spotify.webp",
+      "kind": "social",
+      "main": false
+    }
+  ]
+}

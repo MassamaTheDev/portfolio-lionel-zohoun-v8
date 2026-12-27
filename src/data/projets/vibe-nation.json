@@ -1,0 +1,92 @@
+{
+  "title": "Vibe Nation",
+  "visible": true,
+  "flags": [
+    "identity",
+    "logo",
+    "art",
+    "feed"
+  ],
+  "tags": [
+    "freelance"
+  ],
+  "desk": true,
+  "previews": [
+    {
+      "image": "/src/assets/photos/vibe-planche.webp",
+      "alt": {
+        "fr": "Vibe Nation, réseaux sociaux, cartes, affiche et t-shirts",
+        "en": "Vibe Nation, social media, cards, poster and t-shirts"
+      }
+    },
+    {
+      "image": "/src/assets/photos/vibe-logos.webp",
+      "alt": {
+        "fr": "Vibe Nation, VN Agency et VN Club, déclinaisons des logos",
+        "en": "Vibe Nation, VN Agency and VN Club, logo variations"
+      }
+    },
+    {
+      "image": "/src/assets/photos/vn-planche.webp",
+      "alt": {
+        "fr": "VN Agency, panneau, papeterie, polos et dépliants",
+        "en": "VN Agency, billboard, stationery, polo shirts and leaflets"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "L'identité d'un média Gen Z béninois et de ses deux extensions, VN Agency et VN Club.",
+    "en": "The identity of a Beninese Gen Z media and its two offshoots, VN Agency and VN Club."
+  },
+  "client": {
+    "fr": "Vibe Nation, Gen Z, Bénin",
+    "en": "Vibe Nation, Gen Z, Benin"
+  },
+  "role": {
+    "fr": "Directeur artistique, brand designer",
+    "en": "Art director, brand designer"
+  },
+  "stack": [
+    "Illustrator",
+    "Photoshop",
+    "Figma",
+    "Midjourney"
+  ],
+  "challenge": {
+    "fr": "Un écosystème africain en trois piliers : Media, Agency, Club. Le média crée l'audience, l'agence la monétise, le club la ramène à la culture.\n\nVibe Nation, en tant que média, voulait connecter des marques à un jeune public, mais n'avait pas d'identité propre. Son agence et son club risquaient de passer pour deux marques sans lien.",
+    "en": "A three-pillar African ecosystem: Media, Agency, Club. The media generates the audience, the agency monetizes it, the club feeds it back into culture.\n\nVibe Nation, as a media, wanted to connect brands with a young audience, but had no identity of its own. Its agency and its club risked looking like two unrelated brands."
+  },
+  "message": {
+    "fr": "En reconnaître une, c'est reconnaître les trois.",
+    "en": "Recognise one and you recognise all three."
+  },
+  "solution": {
+    "fr": "Construire une identité modulaire : un monogramme commun, une base noir et blanc avec des couleurs d'accent franches, et deux déclinaisons, VN Agency et VN Club, qui réutilisent les mêmes formes.",
+    "en": "Build one modular identity: a shared monogram, a black-and-white base with bold accent colors, and two variants, VN Agency and VN Club, reusing the same shapes."
+  },
+  "outcome": {
+    "fr": "Un système de logos en trois variations et une identité visuelle, appliqués à la papeterie, au textile et aux réseaux sociaux pour que la marque reste cohérente partout.",
+    "en": "A logo system of three variations and a visual identity, applied across stationery, apparel and social media so the brand stays consistent everywhere."
+  },
+  "figures": [
+    {
+      "figure": "3",
+      "label": {
+        "fr": "entités",
+        "en": "entities"
+      }
+    },
+    {
+      "figure": "1",
+      "label": {
+        "fr": "monogramme commun",
+        "en": "shared monogram"
+      }
+    }
+  ],
+  "credits": {
+    "fr": "Freelance",
+    "en": "Freelance"
+  },
+  "order": 4
+}

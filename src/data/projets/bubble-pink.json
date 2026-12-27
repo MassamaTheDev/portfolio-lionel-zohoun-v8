@@ -1,0 +1,89 @@
+{
+  "title": "Bubble Pink",
+  "visible": true,
+  "flags": [
+    "art",
+    "feed",
+    "ai"
+  ],
+  "tags": [
+    "freelance"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/bubble-pink-1.webp",
+      "alt": {
+        "fr": "Bubble Pink, visuel 1",
+        "en": "Bubble Pink, visual 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/bubble-pink-2.webp",
+      "alt": {
+        "fr": "Bubble Pink, visuel 2",
+        "en": "Bubble Pink, visual 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/bubble-pink-3.webp",
+      "alt": {
+        "fr": "Bubble Pink, visuel 3",
+        "en": "Bubble Pink, visual 3"
+      }
+    },
+    {
+      "image": "/src/assets/photos/bubble-pink-4.webp",
+      "alt": {
+        "fr": "Bubble Pink, visuel 4",
+        "en": "Bubble Pink, visual 4"
+      }
+    },
+    {
+      "image": "/src/assets/photos/bubble-pink-5.webp",
+      "alt": {
+        "fr": "Bubble Pink, visuel 5",
+        "en": "Bubble Pink, visual 5"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "Des visuels de menu générés par IA, sous direction artistique, pour des clients sans budget photo.",
+    "en": "AI-generated menu visuals, art directed, for clients with no photo budget."
+  },
+  "client": {
+    "fr": "Bubble Pink",
+    "en": "Bubble Pink"
+  },
+  "role": {
+    "fr": "Direction artistique, prompt design",
+    "en": "Art direction, prompt design"
+  },
+  "stack": [
+    "Gemini",
+    "Perplexity",
+    "Midjourney",
+    "Ideogram"
+  ],
+  "challenge": {
+    "fr": "Je n'avais que la carte du menu et quelques photos éparses.\n\nLes clients n'avaient pas les moyens de payer un shooting photo professionnel pour leur menu.",
+    "en": "All I had was the menu card and a few scattered photos.\n\nThe clients could not afford a professional photo shoot for their menu."
+  },
+  "message": {
+    "fr": "Un petit budget n'empêche pas un plat de donner faim.",
+    "en": "A small budget can still make a dish look good enough to crave."
+  },
+  "solution": {
+    "fr": "Étudier de vraies photos professionnelles de chaque plat, rédiger un brief précis par plat, puis sélectionner et retoucher.",
+    "en": "Study real professional photos of each dish, write a precise brief per dish, then select and retouch."
+  },
+  "outcome": {
+    "fr": "Un ensemble de plats cohérents et appétissants, prêt pour les menus et les réseaux sociaux, produit sans shooting photo.",
+    "en": "A coherent, appetizing set of dishes, ready for menus and social media, produced without a photo shoot."
+  },
+  "credits": {
+    "fr": "Freelance",
+    "en": "Freelance"
+  },
+  "order": 14
+}

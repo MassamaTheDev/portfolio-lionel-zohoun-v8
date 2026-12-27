@@ -1,0 +1,65 @@
+{
+  "title": "Alkebulan Branding",
+  "visible": true,
+  "folder": "Alkebulan Studios 55",
+  "flags": [
+    "identity",
+    "branding"
+  ],
+  "tags": [
+    "freelance"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/as55-tshirts.webp",
+      "alt": {
+        "fr": "Alkebulan Studios 55, t-shirts",
+        "en": "Alkebulan Studios 55, t-shirts"
+      },
+      "focus": "42% 50%"
+    }
+  ],
+  "sentence": {
+    "fr": "Identité et stratégie de marque pour un nouveau studio créatif, construites à partir d'une page blanche.",
+    "en": "Identity and brand strategy for a new creative studio, built from a blank page."
+  },
+  "client": {
+    "fr": "Alkebulan Studios 55",
+    "en": "Alkebulan Studios 55"
+  },
+  "role": {
+    "fr": "Lead Designer",
+    "en": "Lead Designer"
+  },
+  "year": "2023",
+  "challenge": {
+    "fr": "Une marque de cinéma panafricaine en passe de s'internationaliser avait besoin d'une identité visuelle à la hauteur de son ambition.\n\nLa marque devait paraître internationale avant de l'être. Chaque décision visuelle, du logo à la signalétique, devait refléter l'envergure visée.",
+    "en": "A pan-African cinema brand going international needed a visual identity with the same ambition.\n\nThe brand had to feel international before it went international. Every visual decision, from the logo to the signage, had to project the scale it was aiming for."
+  },
+  "solution": {
+    "fr": "J'ai porté toute la vision créative, du premier brief à la présentation finale : logo, système d'identité, déploiements digitaux et print, jusqu'à la signalétique intérieure.",
+    "en": "I led the complete creative vision, from the first brief to the final presentation: logo, identity system, digital and print rollouts, even indoor signs."
+  },
+  "outcome": {
+    "fr": "Plus de dix maquettes numériques et physiques pour la présentation au client.",
+    "en": "Ten-plus digital and physical mockups for the client presentation."
+  },
+  "figures": [
+    {
+      "figure": "10+",
+      "label": {
+        "fr": "maquettes livrées",
+        "en": "mockups delivered"
+      }
+    },
+    {
+      "figure": "6",
+      "label": {
+        "fr": "semaines",
+        "en": "weeks"
+      }
+    }
+  ],
+  "order": 5
+}

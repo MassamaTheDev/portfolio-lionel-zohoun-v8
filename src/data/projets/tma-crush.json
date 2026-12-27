@@ -1,0 +1,49 @@
+{
+  "title": "TMA Crush",
+  "visible": true,
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/tma-crush-1.webp",
+      "alt": {
+        "fr": "TMA Crush, application 1",
+        "en": "TMA Crush, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/tma-crush-2.webp",
+      "alt": {
+        "fr": "TMA Crush, application 2",
+        "en": "TMA Crush, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/tma-crush-planche.webp",
+      "alt": {
+        "fr": "TMA Crush, planche complète",
+        "en": "TMA Crush, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "TMA Crush",
+    "en": "TMA Crush"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "Freelance et en poste",
+    "en": "Freelance and in-house"
+  },
+  "order": 21
+}

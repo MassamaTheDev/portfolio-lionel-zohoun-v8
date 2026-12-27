@@ -1,0 +1,99 @@
+{
+  "title": "Treize XIII",
+  "visible": true,
+  "flags": [
+    "branding",
+    "logo",
+    "art",
+    "feed"
+  ],
+  "tags": [
+    "collab"
+  ],
+  "desk": true,
+  "previews": [
+    {
+      "image": "/src/assets/photos/treize-hoodie.webp",
+      "alt": {
+        "fr": "Treize XIII, affiche avec sweat à capuche",
+        "en": "Treize XIII, hoodie poster"
+      }
+    },
+    {
+      "image": "/src/assets/photos/treize-boite.webp",
+      "alt": {
+        "fr": "Treize XIII, boîte de livraison",
+        "en": "Treize XIII, shipping box"
+      }
+    },
+    {
+      "image": "/src/assets/photos/treize-logo.webp",
+      "alt": {
+        "fr": "Treize XIII, construction du logo et typographies",
+        "en": "Treize XIII, logo construction and typefaces"
+      }
+    },
+    {
+      "image": "/src/assets/photos/treize-campagne.webp",
+      "alt": {
+        "fr": "Treize XIII, campagne photo",
+        "en": "Treize XIII, photo campaign"
+      }
+    },
+    {
+      "image": "/src/assets/photos/treize-instagram.webp",
+      "alt": {
+        "fr": "Treize XIII, profil Instagram",
+        "en": "Treize XIII, Instagram profile"
+      }
+    },
+    {
+      "image": "/src/assets/photos/treize-symboles.webp",
+      "alt": {
+        "fr": "Treize XIII, icône et symboles",
+        "en": "Treize XIII, app icon and symbols"
+      }
+    },
+    {
+      "image": "/src/assets/photos/treize-sacs.webp",
+      "alt": {
+        "fr": "Treize XIII, sacs",
+        "en": "Treize XIII, shopping bags"
+      }
+    },
+    {
+      "image": "/src/assets/photos/treize-panneau.webp",
+      "alt": {
+        "fr": "Treize XIII, panneau « Le chiffre qui te va si bien »",
+        "en": "Treize XIII, street sign"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "Un label streetwear ancré dans les motifs africains.",
+    "en": "A streetwear label rooted in African patterns."
+  },
+  "client": {
+    "fr": "Treize TM",
+    "en": "Treize TM"
+  },
+  "role": {
+    "fr": "Brand Designer",
+    "en": "Brand Designer"
+  },
+  "year": "2022",
+  "stack": [
+    "Illustrator",
+    "Photoshop",
+    "Blender"
+  ],
+  "challenge": {
+    "fr": "Construire l'identité de marque complète d'un label streetwear : logo, typographie, présence digitale et direction des réseaux sociaux.",
+    "en": "Build the full brand identity for a streetwear label: logo, typography, digital presence and social media direction."
+  },
+  "credits": {
+    "fr": "Unrail Studios, Paul Flan",
+    "en": "Unrail Studios, Paul Flan"
+  },
+  "order": 1
+}

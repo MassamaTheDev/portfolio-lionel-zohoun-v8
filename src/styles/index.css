@@ -1,0 +1,289 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Inter Variable';
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono Variable';
+  src: url('@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+/* Tokens : chaque variable --color-x donne les classes bg-x, text-x, border-x. */
+@theme {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  --color-ink: #1d1d1f;
+  --color-ink-soft: #5b5b60;
+  --color-paper: #ededee;
+  --color-window: #ffffff;
+  --color-night: #15171a;
+  --color-surface: #2b2b2b;
+  --color-graphite: #1c1c1e;
+  --color-graphite-bar: #29292b;
+  --color-select: #2459c5;
+  --color-sky: #3b9bff;
+  --color-action: #0a6cff;
+  --color-notice: #f4f4f4;
+  --color-brief-light: #5bf675;
+  --color-brief: #0dbc29;
+  --color-folder-back: #3b83b3;
+  --color-folder-light: #7fd6ff;
+  --color-folder: #1f8ff2;
+  --color-note: #ffe08f;
+  --color-sun: #ffcc2f;
+  --color-pin: #e0443a;
+  --color-close: #ec6a5e;
+  --color-minimize: #f4bf4f;
+  --color-online: #61c554;
+  --color-tint-blue: #cfe3fb;
+  --color-tint-yellow: #ffe9ae;
+  --color-tint-green: #cdebd9;
+  --color-tint-red: #fbd5cf;
+  --color-tint-violet: #e0d8f8;
+
+  /* Les couleurs qui changent avec le thème : version sombre ici, version claire plus bas. */
+  --color-fg: #ffffff;
+  --color-fg-soft: #cfcfd5;
+  --color-solid: #1c1c1e;
+  --color-line: #ffffff26;
+  --color-link: #8cc0ff;
+  --color-wall: #000000;
+  --color-wall-far: #2b2b2b;
+  --color-page: #0b0b0d;
+  --color-card: #17171a;
+  --color-card-edge: #3a3a43;
+  --color-chip: #232328;
+
+  --shadow-window: 0 24px 60px -18px rgb(0 0 0 / 0.45), 0 2px 8px rgb(0 0 0 / 0.12);
+  --shadow-card: 0 14px 30px -14px rgb(0 0 0 / 0.35);
+
+  --animate-beep: beep 3.6s ease-in-out infinite;
+  @keyframes beep {
+    0%,
+    55%,
+    64%,
+    68%,
+    78%,
+    100% {
+      background-color: color-mix(in srgb, var(--color-fg) 14%, transparent);
+      color: var(--color-fg);
+      box-shadow: 0 0 0 0 transparent;
+    }
+    56.5%,
+    62.5%,
+    69.5%,
+    76.5% {
+      background-color: var(--color-window);
+      color: var(--color-ink);
+      box-shadow: 0 0 0.75rem rgb(255 255 255 / 0.55);
+    }
+  }
+  --animate-jiggle: jiggle 3.6s ease-in-out infinite;
+  @keyframes jiggle {
+    0%,
+    54%,
+    82%,
+    100% {
+      transform: none;
+    }
+    58%,
+    66%,
+    74% {
+      transform: translateY(-0.5px) rotate(-3deg);
+    }
+    62%,
+    70%,
+    78% {
+      transform: translateY(0.5px) rotate(3deg);
+    }
+  }
+  --animate-call: call 4.5s ease-in-out infinite;
+  @keyframes call {
+    0%,
+    62%,
+    100% {
+      transform: none;
+    }
+    68% {
+      transform: translateY(-0.9rem) rotate(-7deg);
+    }
+    74% {
+      transform: translateY(0) rotate(6deg);
+    }
+    80% {
+      transform: translateY(-0.45rem) rotate(-4deg);
+    }
+    86% {
+      transform: translateY(0) rotate(2deg);
+    }
+  }
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  --animate-sheet: sheet 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  @keyframes sheet {
+    from {
+      opacity: 0;
+      transform: translateY(1rem) scale(0.97);
+    }
+  }
+  --animate-hover: hover 5s ease-in-out infinite;
+  @keyframes hover {
+    50% {
+      transform: translateY(-1.1rem) rotate(-1.2deg);
+    }
+  }
+  --animate-shade: shade 5s ease-in-out infinite;
+  @keyframes shade {
+    50% {
+      transform: scale(0.88);
+      opacity: 0.75;
+    }
+  }
+  --animate-cursor: cursor 1s steps(1) infinite;
+  @keyframes cursor {
+    50% {
+      opacity: 0;
+    }
+  }
+  --animate-float: float 7s ease-in-out infinite;
+  @keyframes float {
+    0%,
+    100% {
+      transform: translate(0, 0) rotate(-1.5deg);
+    }
+    35% {
+      transform: translate(7px, -13px) rotate(1deg);
+    }
+    70% {
+      transform: translate(-6px, 5px) rotate(1.8deg);
+    }
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --glass-thin: linear-gradient(160deg, rgb(255 255 255 / 0.2), rgb(255 255 255 / 0.08));
+    --glass-thick: linear-gradient(165deg, rgb(62 62 69 / 0.36), rgb(18 18 21 / 0.54));
+    --glass-page: rgb(14 14 16 / 0.6);
+    --glass-filter: blur(24px) saturate(180%) brightness(0.76);
+    --glass-edge: rgb(255 255 255 / 0.2);
+    --glass-shine: rgb(255 255 255 / 0.38);
+  }
+  /* « tone » et non « theme » : ce nom ne risque pas d'être repris par la page qui héberge le site. */
+  :root[data-tone='light'] {
+    color-scheme: light;
+    --color-fg: #1d1d1f;
+    --color-fg-soft: #47474d;
+    --color-solid: #ffffff;
+    --color-line: #00000024;
+    --color-link: #0a5fd0;
+    --color-wall: #b9bec8;
+    --color-wall-far: #f7f7f9;
+    --color-page: #e1e1e6;
+    --color-card: #f4f4f5;
+    --color-card-edge: #bebecd;
+    --color-chip: #eaeaee;
+    --glass-thin: linear-gradient(160deg, rgb(255 255 255 / 0.55), rgb(255 255 255 / 0.28));
+    --glass-thick: linear-gradient(165deg, rgb(255 255 255 / 0.8), rgb(248 249 251 / 0.7));
+    --glass-page: rgb(240 241 244 / 0.76);
+    --glass-filter: blur(24px) saturate(180%) brightness(1.18);
+    --glass-edge: rgb(255 255 255 / 0.75);
+    --glass-shine: rgb(255 255 255 / 0.95);
+  }
+  /* Toutes les tailles sont en rem : dossiers, dock, notifications et fenêtres grandissent avec l'écran.
+     1rem vaut 16px sur un écran de 1440 x 900 ; les pourcentages gardent des bornes lisibles. */
+  html {
+    font-size: clamp(87.5%, 4.1vw, 106%);
+  }
+  @media (width >= 40rem) {
+    html {
+      font-size: 100%;
+    }
+  }
+  @media (width >= 64rem) {
+    html {
+      font-size: clamp(90%, min(1.111vw, 1.778vh), 175%);
+    }
+  }
+  body {
+    @apply bg-wall font-sans text-fg antialiased;
+    overflow: hidden;
+  }
+  h1,
+  h2 {
+    @apply font-black uppercase;
+    letter-spacing: -0.05em;
+    word-spacing: 0.06em;
+    line-height: 1.02;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-link);
+    outline-offset: 3px;
+  }
+}
+
+@utility desk-grid {
+  background-image:
+    linear-gradient(var(--color-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+  background-size: 7rem 7rem;
+  background-position: center top;
+}
+/* Le fond d'écran : le style « Surface dark » de la maquette, et son inverse clair. */
+@utility wallpaper {
+  background-image: linear-gradient(to bottom left, var(--color-wall-far), var(--color-wall) 62%);
+}
+@utility no-bar {
+  scrollbar-width: none;
+}
+/* Le verre liquide : flou, couleurs ravivées, arête brillante en haut et reflet à l'intérieur.
+   « glass » est fin (dock, boutons), « glass-window » plus dense pour que le texte reste lisible. */
+@utility glass {
+  background: var(--glass-thin);
+  backdrop-filter: blur(20px) saturate(200%);
+  border: 1px solid var(--glass-edge);
+  box-shadow:
+    0 8px 32px rgb(0 0 0 / 0.2),
+    inset 0 1.5px 0 var(--glass-shine),
+    inset 0 -1px 0 rgb(0 0 0 / 0.08),
+    inset 0 0 24px rgb(255 255 255 / 0.08);
+}
+@utility glass-window {
+  background: var(--glass-thick);
+  backdrop-filter: var(--glass-filter);
+  border: 1px solid var(--glass-edge);
+  box-shadow:
+    0 30px 70px -20px rgb(0 0 0 / 0.55),
+    0 2px 10px rgb(0 0 0 / 0.14),
+    inset 0 1.5px 0 var(--glass-shine),
+    inset 1px 0 0 rgb(255 255 255 / 0.08),
+    inset 0 -1px 0 rgb(255 255 255 / 0.1),
+    inset 0 0 40px rgb(255 255 255 / 0.045);
+}
+@utility glass-page {
+  background-color: var(--glass-page);
+  backdrop-filter: blur(36px) saturate(170%);
+}
+
+/* Au doigt, glisser une photo ou une note au-delà de la première ne doit pas revenir à la page précédente. */
+@media (pointer: coarse) {
+  html { overscroll-behavior-x: none; }
+}

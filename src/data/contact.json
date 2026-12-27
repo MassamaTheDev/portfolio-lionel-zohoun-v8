@@ -1,0 +1,56 @@
+{
+  "email": "lioneldzohoun@gmail.com",
+  "phone": "+33 7 44 27 31 61",
+  "city": "Paris, France",
+  "cv": "https://drive.google.com/file/d/1Tk2TvUhJLUM1kdSWcxSqAWU65L_YQSmf/view",
+  "portfolio": "https://nekketsu.ratelabs.cloud/raw/P2026.pdf",
+  "drive": "https://drive.google.com/drive/folders/1aoclsnhKX4OzbhQZvuBoUn-LAN2_4UOS",
+  "projects": "https://www.behance.net/lionelzohoun",
+  "links": [
+    {
+      "name": "LinkedIn",
+      "label": {
+        "fr": "Lionel Zohoun, LinkedIn",
+        "en": "Lionel Zohoun, LinkedIn"
+      },
+      "href": "https://www.linkedin.com/in/lionel-zohoun/",
+      "image": "/src/assets/icons/linkedin.webp"
+    },
+    {
+      "name": "Behance",
+      "label": {
+        "fr": "Portfolio sur Behance",
+        "en": "Portfolio on Behance"
+      },
+      "href": "https://www.behance.net/lionelzohoun",
+      "image": "/src/assets/icons/behance.webp"
+    },
+    {
+      "name": "Instagram",
+      "label": {
+        "fr": "Portfolio sur Instagram",
+        "en": "Portfolio on Instagram"
+      },
+      "href": "https://www.instagram.com/massam_art/",
+      "image": "/src/assets/icons/instagram.webp"
+    },
+    {
+      "name": "GitHub",
+      "label": {
+        "fr": "GitHub",
+        "en": "GitHub"
+      },
+      "href": "https://github.com/MassamaTheDev",
+      "image": "/src/assets/icons/github.webp"
+    },
+    {
+      "name": "Pinterest",
+      "label": {
+        "fr": "Mes tableaux Pinterest",
+        "en": "My Pinterest boards"
+      },
+      "href": "https://www.pinterest.com/massama_/_profile/",
+      "image": "/src/assets/icons/pinterest.webp"
+    }
+  ]
+}

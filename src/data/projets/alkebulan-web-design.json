@@ -1,0 +1,35 @@
+{
+  "title": "Alkebulan Web design",
+  "visible": true,
+  "folder": "Alkebulan Studios 55",
+  "flags": [
+    "web"
+  ],
+  "tags": [
+    "freelance"
+  ],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/as55-site.webp",
+      "alt": {
+        "fr": "Alkebulan Studios 55, pages du site",
+        "en": "Alkebulan Studios 55, website pages"
+      }
+    }
+  ],
+  "sentence": {
+    "fr": "Un site web et un design system qui prolongent la nouvelle identité du studio sur chaque page.",
+    "en": "A website and design system that extend the studio's new identity across every page."
+  },
+  "client": {
+    "fr": "Alkebulan Studios 55",
+    "en": "Alkebulan Studios 55"
+  },
+  "role": {
+    "fr": "Lead Designer",
+    "en": "Lead Designer"
+  },
+  "year": "2023",
+  "order": 7
+}

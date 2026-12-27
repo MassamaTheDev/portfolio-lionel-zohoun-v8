@@ -1,0 +1,49 @@
+{
+  "title": "Ly Confection",
+  "visible": true,
+  "flags": [
+    "identity",
+    "logo"
+  ],
+  "tags": [],
+  "desk": false,
+  "previews": [
+    {
+      "image": "/src/assets/photos/ly-confection-1.webp",
+      "alt": {
+        "fr": "Ly Confection, application 1",
+        "en": "Ly Confection, application 1"
+      }
+    },
+    {
+      "image": "/src/assets/photos/ly-confection-2.webp",
+      "alt": {
+        "fr": "Ly Confection, application 2",
+        "en": "Ly Confection, application 2"
+      }
+    },
+    {
+      "image": "/src/assets/photos/ly-confection-planche.webp",
+      "alt": {
+        "fr": "Ly Confection, planche complète",
+        "en": "Ly Confection, full board"
+      }
+    }
+  ],
+  "client": {
+    "fr": "Ly Confection",
+    "en": "Ly Confection"
+  },
+  "role": {
+    "fr": "Designer de marque",
+    "en": "Brand designer"
+  },
+  "stack": [
+    "Illustrator"
+  ],
+  "credits": {
+    "fr": "Freelance et en poste",
+    "en": "Freelance and in-house"
+  },
+  "order": 24
+}
