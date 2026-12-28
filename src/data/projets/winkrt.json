@@ -2,8 +2,7 @@
   "title": "WinKRT",
   "visible": true,
   "flags": [
-    "mobile",
-    "ux"
+    "mobile"
   ],
   "tags": [],
   "desk": true,

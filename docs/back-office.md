@@ -29,7 +29,7 @@ Une fiche par projet : nouveau, supprimer, réorganiser, dupliquer. Dans la fich
 - « Visible sur le site » : décoché, le projet reste dans le back-office et disparaît du site.
 - « Dossier du client » : pour un client qui a plusieurs projets. Vide, le projet est un fichier seul dans Documents.
 - « Visuels » : des images ou des vidéos (MP4 en H.264 ou WebM, 20 Mo au plus). Dans le diaporama, une vidéo va jusqu'à sa fin avant de passer au visuel suivant.
-- « Flags » : ce qu'est le projet (Logo design, Web design...). Le premier coché s'affiche en jaune, tous apparaissent dans « More info ». Ils rangent aussi le projet dans les sous-dossiers de Documents.
+- « Flags » : ce qu'est le projet (Logo design, Web design...). Le premier choisi s'affiche en jaune, tous apparaissent dans « More info ». Ils rangent aussi le projet dans les sous-dossiers de Documents.
 - « Tags » : les filtres du Finder. Ils ne s'écrivent pas sur le projet. Freelance : seul. Na collabo : avec quelqu'un. Skill exploration : école et fictif.
 
 ### Dossiers clients

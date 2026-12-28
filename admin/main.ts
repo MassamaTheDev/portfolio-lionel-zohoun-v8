@@ -26,8 +26,8 @@ const media: Field[] = [{ name: 'image', label: 'Image ou vidéo', widget: 'file
 const onDesk: Field = { name: 'desk', label: 'Posé sur le bureau', widget: 'boolean', required: false, default: false, hint: 'Sept places sur le bureau : les suivants restent dans le Finder.' }
 const year: Field = { name: 'year', label: 'Année', widget: 'string', required: false, hint: 'Par exemple 2025 ou 2025-2026.' }
 const https: [string, string] = ['^https?://', 'Une adresse qui commence par https://']
-/** Une liste à cocher, tirée de la page « Flags, tags et sous-dossiers ». */
-const sorting = (name: 'flags' | 'tags', label: string, hint: string): Field => ({ name, label, hint, widget: 'relation', collection: 'contenus', file: 'classement', value_field: `${name}.*.id`, display_fields: [`${name}.*.label.fr`], search_fields: [`${name}.*.label.fr`], multiple: true, required: false, dropdown_threshold: 40 })
+/** Une liste déroulante à choix multiples, tirée de la page « Flags, tags et sous-dossiers ». */
+const sorting = (name: 'flags' | 'tags', label: string, hint: string): Field => ({ name, label, hint, widget: 'relation', collection: 'contenus', file: 'classement', value_field: `${name}.*.id`, display_fields: [`${name}.*.label.fr`], search_fields: [`${name}.*.label.fr`], multiple: true, required: false, dropdown_threshold: 0 })
 
 const id: Field = { name: 'id', label: 'Identifiant', widget: 'string', pattern: ['^[a-z0-9-]+$', 'Minuscules, chiffres et tirets'], hint: "Sans espace ni accent. Ne le change plus ensuite : les projets s'en servent." }
 
@@ -57,7 +57,7 @@ const projets: EntryCollection = {
     visible,
     { name: 'previews', label: 'Visuels', label_singular: 'visuel', widget: 'list', min: 1, summary: '{{alt.fr}}', thumbnail: 'image', collapsed: true, fields: media, hint: 'Images ou vidéos. Le premier sert de couverture. Ils défilent dans la fenêtre du projet.' },
     { name: 'folder', label: 'Dossier du client', widget: 'relation', collection: 'dossiers', value_field: 'title', display_fields: ['title'], search_fields: ['title'], required: false, hint: "Pour un client qui a plusieurs projets. Vide : le projet est un fichier seul dans Documents." },
-    sorting('flags', 'Flags du projet', "Ce qu'est le projet. Le premier coché s'affiche en jaune, tous apparaissent dans « More info », et ils rangent le projet dans les sous-dossiers de Documents."),
+    sorting('flags', 'Flags du projet', "Ce qu'est le projet. Le premier choisi s'affiche en jaune, tous apparaissent dans « More info », et ils rangent le projet dans les sous-dossiers de Documents."),
     sorting('tags', 'Tags', "Les filtres « Tags » du Finder. Ils ne s'écrivent pas sur le projet. Freelance : seul. Na collabo : avec quelqu'un. Skill exploration : école et fictif."),
     { ...onDesk, hint: 'Pour un projet sans dossier. Sinon, règle-le sur la fiche du dossier.' } as Field,
     { name: 'link', label: 'Lien « Voir le projet »', widget: 'string', required: false, pattern: https, hint: 'Vide : le lien par défaut de la page « Contact et liens ».' },
@@ -154,7 +154,7 @@ const contenus: FileCollection = {
     {
       name: 'classement', label: 'Flags, tags et sous-dossiers', file: 'src/data/classement.json',
       fields: [
-        { name: 'flags', label: 'Flags de projet', label_singular: 'flag', widget: 'list', summary: '{{label.fr}}', collapsed: true, fields: [both('label', 'Nom', 'string', needed), id], hint: "Ajoute un flag, enregistre, puis coche-le dans un sous-dossier ci-dessous." },
+        { name: 'flags', label: 'Flags de projet', label_singular: 'flag', widget: 'list', summary: '{{label.fr}}', collapsed: true, fields: [both('label', 'Nom', 'string', needed), id], hint: "Ajoute un flag, enregistre, puis choisis-le dans un sous-dossier ci-dessous." },
         { name: 'types', label: 'Sous-dossiers de Documents', label_singular: 'sous-dossier', widget: 'list', summary: '{{label.fr}}', collapsed: true, fields: [both('label', 'Nom', 'string', needed), id, sorting('flags', 'Flags réunis ici', 'Le sous-dossier montre tous les projets qui portent un de ces flags.')] },
         { name: 'tags', label: 'Tags', label_singular: 'tag', widget: 'list', summary: '{{label.fr}}', collapsed: true, fields: [both('label', 'Nom', 'string', needed), id] },
       ],

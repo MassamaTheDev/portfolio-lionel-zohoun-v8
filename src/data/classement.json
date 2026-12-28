@@ -57,13 +57,6 @@
       }
     },
     {
-      "id": "ux",
-      "label": {
-        "fr": "UX design",
-        "en": "UX design"
-      }
-    },
-    {
       "id": "product",
       "label": {
         "fr": "Product design",
@@ -94,8 +87,8 @@
     {
       "id": "photo",
       "label": {
-        "fr": "Photo editing",
-        "en": "Photo editing"
+        "fr": "Photography",
+        "en": "Photography"
       }
     },
     {
@@ -137,7 +130,6 @@
       "flags": [
         "web",
         "mobile",
-        "ux",
         "product"
       ]
     },
