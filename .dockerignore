@@ -6,4 +6,5 @@ apercu
 .git
 .env
 messages.jsonl
+src/assets/zipline
 admin.json

@@ -17,6 +17,7 @@ const errors: Record<string, string> = {
   different: 'Les deux nouveaux mots de passe sont différents.',
   rate: 'Trop d\'essais. Réessaie dans dix minutes.',
   mail: "Le mail n'est pas parti. Vérifie SMTP_PASS et SITE_URL dans Coolify.",
+  stockage: 'Le serveur ne peut rien enregistrer. Dans Coolify, ajoute un volume monté sur /data (Persistent Storage), puis redéploie.',
   github: 'Mot de passe correct, mais GitHub refuse la connexion. Vérifie GITHUB_TOKEN dans Coolify : le jeton a peut-être expiré.',
 }
 

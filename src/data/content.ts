@@ -3,6 +3,7 @@ import me from './apropos.json'
 import sorting from './classement.json'
 import reach from './contact.json'
 import { clean } from '@/utils/clean'
+import { isVideo } from '@/utils/media'
 import bin from './corbeille.json'
 import tunes from './musique.json'
 import noteData from './notes.json'
@@ -23,6 +24,10 @@ const photoFiles = import.meta.glob<string>('/src/assets/photos/**/*', { eager: 
 // L'aperçu en un seul fichier n'embarque pas de miniatures : il réutilise les grands visuels. Une vidéo n'a pas de miniature non plus.
 const miniFiles = import.meta.glob<string>(['/src/assets/photos/**/*', '!**/*.{mp4,webm,mov}'], { eager: true, import: 'default', query: { w: '640', withoutEnlargement: '', format: 'webp' } })
 
+// Les images Zipline, copiées avant le build par scripts/medias.mjs. Aussi larges que celles du dépôt : 2000 px au plus.
+const copiedFiles = import.meta.glob<string>('/src/assets/zipline/*', { eager: true, import: 'default', query: { w: '2000', withoutEnlargement: '', format: 'webp' } })
+const copiedMinis = import.meta.glob<string>('/src/assets/zipline/*', { eager: true, import: 'default', query: { w: '640', withoutEnlargement: '', format: 'webp' } })
+
 const media = (path = '') => photoFiles[path] ?? iconFiles[path]
 
 /** L'aperçu en un seul fichier, celui que l'on valide avant la mise en ligne. */
@@ -36,7 +41,14 @@ const thumbFiles = isPreview ? photoFiles : miniFiles
 /** focus : le point à garder visible quand le visuel est recadré, par exemple '42% 50%'. */
 type Saved = { image: string; alt: Text; focus?: string }
 
-const toShot = ({ image, alt, focus }: Saved) => ({ src: photoFiles[image], thumb: thumbFiles[image] ?? photoFiles[image], alt: alt ?? '', focus })
+const toShot = ({ image = '', alt, focus }: Saved) => {
+  const copied = `/src/assets/zipline/${image.split('/').at(-1)}`
+  const remote = image.startsWith('http')
+  // Une vidéo Zipline se lit à son adresse ; une image Zipline disparue n'a pas de copie, et son visuel est écarté.
+  const src = !remote ? photoFiles[image] : isVideo(image) ? image : copiedFiles[copied]
+  const thumb = remote ? copiedMinis[copied] : thumbFiles[image]
+  return { src, thumb: thumb ?? src, alt: alt ?? '', focus }
+}
 
 export type Shot = ReturnType<typeof toShot>
 

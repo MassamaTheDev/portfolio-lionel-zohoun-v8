@@ -28,9 +28,18 @@ Une fiche par projet : nouveau, supprimer, réorganiser, dupliquer. Dans la fich
 
 - « Visible sur le site » : décoché, le projet reste dans le back-office et disparaît du site.
 - « Dossier du client » : pour un client qui a plusieurs projets. Vide, le projet est un fichier seul dans Documents.
-- « Visuels » : des images ou des vidéos (MP4 en H.264 ou WebM, 20 Mo au plus). Dans le diaporama, une vidéo va jusqu'à sa fin avant de passer au visuel suivant.
+- « Visuels » : des images (JPG, PNG, WebP) ou des vidéos (MP4 en H.264 ou WebM), 95 Mo au plus. « Envoyer un fichier » les range sur Zipline, dans le dossier du premier flag. En première position, préfère une image : elle sert de couverture. Dans le diaporama, une vidéo va jusqu'à sa fin avant de passer au visuel suivant.
 - « Flags » : ce qu'est le projet (Logo design, Web design...). Le premier choisi s'affiche en jaune, tous apparaissent dans « More info ». Ils rangent aussi le projet dans les sous-dossiers de Documents.
 - « Tags » : les filtres du Finder. Ils ne s'écrivent pas sur le projet. Freelance : seul. Na collabo : avec quelqu'un. Skill exploration : école et fictif.
+
+### Médias
+
+Les images et vidéos des projets, et celles de l'application Photos, vivent sur Zipline, dans `nekketsu-portfolio`. Pour le brancher, voir [Mettre en ligne](deploiement.md).
+
+- Le premier flag du projet décide du sous-dossier. Si tu le changes, les fichiers suivent à l'enregistrement. Un fichier partagé par deux projets va dans le dossier du dernier enregistré.
+- La page « Médias », en haut à gauche, liste tout : envoyer, copier un lien, mettre à la corbeille, restaurer.
+- La corbeille est le sous-dossier « Corbeille » de Zipline. Un fichier y garde son lien, donc il reste visible sur le site tant qu'une fiche l'utilise. « Supprimer définitivement » est sans retour.
+- « Images du dépôt », dans une fiche, donne accès aux anciennes images, rangées sur GitHub.
 
 ### Dossiers clients
 
@@ -50,7 +59,7 @@ Tout le reste, une page par sujet :
 | Contact et liens | E-mail affiché, téléphone, CV, portfolio, réseaux |
 | Google, partage | Titres, descriptions et image de partage |
 
-L'anglais laissé vide reprend le français. Les images sont converties en WebP à l'envoi. Restent dans le code : les libellés de l'interface (menus, boutons) et la mise en page.
+L'anglais laissé vide reprend le français. Les JPG et PNG sont convertis en WebP à l'envoi. Restent dans le code : les libellés de l'interface (menus, boutons) et la mise en page.
 
 ## En local, sans GitHub
 

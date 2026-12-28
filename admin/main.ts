@@ -1,5 +1,6 @@
 import CMS, { type EntryCollection, type Field, type FileCollection } from '@sveltia/cms'
 import logo from '@/assets/icons/about.webp'
+import { registerMedias } from './medias'
 
 type Extra = { required?: boolean; hint?: string }
 type Kind = 'string' | 'text'
@@ -22,7 +23,9 @@ const details: Field[] = [
 ]
 const visual: Field[] = [{ name: 'image', label: 'Image', widget: 'image', choose_url: false }, ...details]
 /** Pour les projets : une image ou une vidéo. */
-const media: Field[] = [{ name: 'image', label: 'Image ou vidéo', widget: 'file', accept: 'image/*,video/mp4,video/webm', choose_url: false, hint: 'Vidéo : MP4 (H.264) ou WebM, 20 Mo au plus, sans son. Dix à vingt secondes suffisent.' }, ...details]
+const media = [{ name: 'image', label: 'Image ou vidéo', widget: 'zipline', hint: "Rangé sur Zipline, dans le dossier du premier flag. Images JPG, PNG ou WebP ; vidéos MP4 (H.264) ou WebM, sans son, dix à vingt secondes. 95 Mo au plus. En première position, préfère une image : elle sert de couverture." }, ...details] as Field[]
+/** Pour l'application Photos : une image, elle aussi sur Zipline. */
+const photo = [{ name: 'image', label: 'Image', widget: 'zipline', only_images: true }, ...details] as Field[]
 const onDesk: Field = { name: 'desk', label: 'Posé sur le bureau', widget: 'boolean', required: false, default: false, hint: 'Sept places sur le bureau : les suivants restent dans le Finder.' }
 const year: Field = { name: 'year', label: 'Année', widget: 'string', required: false, hint: 'Par exemple 2025 ou 2025-2026.' }
 const https: [string, string] = ['^https?://', 'Une adresse qui commence par https://']
@@ -55,7 +58,7 @@ const projets: EntryCollection = {
   fields: [
     { name: 'title', label: 'Nom du projet', widget: 'string' },
     visible,
-    { name: 'previews', label: 'Visuels', label_singular: 'visuel', widget: 'list', min: 1, summary: '{{alt.fr}}', thumbnail: 'image', collapsed: true, fields: media, hint: 'Images ou vidéos. Le premier sert de couverture. Ils défilent dans la fenêtre du projet.' },
+    { name: 'previews', label: 'Visuels', label_singular: 'visuel', widget: 'list', min: 1, summary: '{{alt.fr}}', collapsed: true, fields: media, hint: 'Images ou vidéos. Le premier sert de couverture. Ils défilent dans la fenêtre du projet.' },
     { name: 'folder', label: 'Dossier du client', widget: 'relation', collection: 'dossiers', value_field: 'title', display_fields: ['title'], search_fields: ['title'], required: false, hint: "Pour un client qui a plusieurs projets. Vide : le projet est un fichier seul dans Documents." },
     sorting('flags', 'Flags du projet', "Ce qu'est le projet. Le premier choisi s'affiche en jaune, tous apparaissent dans « More info », et ils rangent le projet dans les sous-dossiers de Documents."),
     sorting('tags', 'Tags', "Les filtres « Tags » du Finder. Ils ne s'écrivent pas sur le projet. Freelance : seul. Na collabo : avec quelqu'un. Skill exploration : école et fictif."),
@@ -159,7 +162,7 @@ const contenus: FileCollection = {
         { name: 'tags', label: 'Tags', label_singular: 'tag', widget: 'list', summary: '{{label.fr}}', collapsed: true, fields: [both('label', 'Nom', 'string', needed), id] },
       ],
     },
-    { name: 'photos', label: 'Application Photos', file: 'src/data/photos.json', fields: [{ name: 'photos', label: 'Photos', label_singular: 'photo', widget: 'list', summary: '{{alt.fr}}', thumbnail: 'image', collapsed: true, fields: [...visual, { name: 'whole', label: "Montrer l'image entière dans la grille", widget: 'boolean', required: false, default: false }, visible] }] },
+    { name: 'photos', label: 'Application Photos', file: 'src/data/photos.json', fields: [{ name: 'photos', label: 'Photos', label_singular: 'photo', widget: 'list', summary: '{{alt.fr}}', collapsed: true, fields: [...photo, { name: 'whole', label: "Montrer l'image entière dans la grille", widget: 'boolean', required: false, default: false }, visible] }] },
     {
       name: 'outils', label: 'Applications : mes outils', file: 'src/data/outils.json',
       fields: [{ name: 'tools', label: 'Outils', label_singular: 'outil', widget: 'list', summary: '{{name}}', thumbnail: 'image', collapsed: true, fields: [{ name: 'name', label: 'Nom', widget: 'string' }, { name: 'image', label: 'Icône', widget: 'image', choose_url: false, media_folder: '/src/assets/icons', public_folder: '/src/assets/icons', hint: 'Carrée, 132 pixels suffisent.' }, { name: 'kind', label: 'Filtre', widget: 'select', options: [{ value: 'creative', label: 'Creativity' }, { value: 'motion', label: 'Motion & Video' }, { value: 'ai', label: 'AI' }, { value: 'dev', label: 'Developer Tools' }, { value: 'nocode', label: 'No-Code' }, { value: 'work', label: 'Productivity' }, { value: 'social', label: 'Social' }] }, { name: 'main', label: 'Première rangée', widget: 'boolean', required: false, default: false }, { name: 'href', label: 'Lien', widget: 'string', required: false }] }],
@@ -204,6 +207,8 @@ if (online) {
     await new Promise(() => {}) // la page s'en va : ne pas ouvrir le CMS entre-temps
   }
 }
+
+registerMedias()
 
 CMS.init({
   config: {

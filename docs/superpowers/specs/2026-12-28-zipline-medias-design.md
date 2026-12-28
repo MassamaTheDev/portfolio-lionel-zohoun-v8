@@ -181,7 +181,7 @@ Avant le build, un script lit les fiches et copie leurs **images** Zipline dans 
 | Où | Ce qui se passe |
 |---|---|
 | Images du site | Toujours visibles |
-| Vidéos du site | Le diaporama passe au visuel suivant. Si aucun visuel ne se charge, il s'arrête au lieu de tourner en boucle |
+| Vidéos du site | Le diaporama passe au visuel suivant après trois secondes, comme pour une image |
 | Page « Médias » et envois | Un message clair ; les textes restent modifiables |
 
 **[Proposé]** L'image fixe à la place d'une vidéo, évoquée plus tôt, est abandonnée : elle demanderait un second fichier par vidéo. Le back-office conseille plutôt une image en première position, car elle sert de couverture.

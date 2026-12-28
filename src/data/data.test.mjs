@@ -26,6 +26,6 @@ test('chaque projet a un dossier et des visuels qui existent', () => {
   const folders = all('dossiers/').map((folder) => folder.title)
   for (const p of projects) {
     if (p.folder) assert(folders.includes(p.folder), `${p.title} : dossier « ${p.folder} » inconnu`)
-    for (const { image } of p.previews) assert(existsSync(new URL(`../..${image}`, here)), `${p.title} : ${image} manque`)
+    for (const { image } of p.previews) assert(/^https?:/.test(image) || existsSync(new URL(`../..${image}`, here)), `${p.title} : ${image} manque`)
   }
 })

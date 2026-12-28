@@ -186,7 +186,7 @@ export function Genie({ src, alt, thumb, onClosed }: { src: string; alt: string;
       <div ref={veil} onClick={close} className="absolute inset-0 bg-black/60 opacity-0" />
       <div ref={stage} aria-hidden className={`pointer-events-none absolute inset-0 ${arrived ? 'opacity-0' : ''}`} />
       {isVideo(src) ? (
-        arrived && <video src={src} controls autoPlay playsInline style={size} className="relative rounded-[0.875rem]" />
+        arrived && <video src={src} crossOrigin="anonymous" controls autoPlay playsInline style={size} className="relative rounded-[0.875rem]" />
       ) : (
         <img src={src} alt={alt} onClick={close} style={size} className={`relative cursor-zoom-out rounded-[0.875rem] ${arrived ? '' : 'invisible'}`} />
       )}

@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url'
 import nodemailer from 'nodemailer'
 import sirv from 'sirv'
 import { acceptable, createReset, githubReady, isReset, isSession, login, setPassword, toGithub } from './admin.mjs'
+import * as medias from './medias.mjs'
 
 // Réglé pour Gmail : il ne manque que SMTP_PASS, un « mot de passe d'application » Google, à écrire seulement dans Coolify.
 const { PORT = 3000, MESSAGES_FILE = 'messages.jsonl', SMTP_HOST = 'smtp.gmail.com', SMTP_PORT = 465, SMTP_USER = 'lioneldzohoun@gmail.com', SMTP_PASS, CONTACT_TO = SMTP_USER, ADMIN_EMAIL = CONTACT_TO, SITE_URL } = process.env
@@ -76,12 +77,13 @@ const answerTo = (res) => (status, error, data) => {
   res.end(JSON.stringify(error ? { error } : { ok: true, ...data }))
 }
 
+// Seules nos pages peuvent écrire : un autre site ne peut pas envoyer de formulaire à la place du visiteur.
+const foreign = ({ headers }) => Boolean(headers.origin) && URL.parse(headers.origin)?.host !== headers.host
+
 /** Ce qui rend une demande irrecevable avant même de la lire : [code, raison], ou rien. */
 function refused(req) {
   if (req.method !== 'POST') return [405, 'method']
-  // Seules nos pages peuvent écrire : un autre site ne peut pas envoyer de formulaire à la place du visiteur.
-  const origin = req.headers.origin
-  if (origin && URL.parse(origin)?.host !== req.headers.host) return [403, 'origin']
+  if (foreign(req)) return [403, 'origin']
   if (!req.headers['content-type']?.startsWith('application/json')) return [415, 'type']
   if (Number(req.headers['content-length']) > MAX_BODY) return [413, 'size']
 }
@@ -121,7 +123,14 @@ async function admin(req, res, action) {
       console.error('Récupération impossible : SMTP_PASS et SITE_URL doivent être disponibles au runtime.')
       return answer(503, 'mail')
     }
-    const link = `${SITE_URL.replace(/\/$/, '')}/admin/compte/#jeton=${await createReset()}`
+    let reset
+    try {
+      reset = await createReset()
+    } catch (error) {
+      console.error('Récupération impossible, le dossier /data manque ou refuse l\'écriture :', error)
+      return answer(503, 'stockage')
+    }
+    const link = `${SITE_URL.replace(/\/$/, '')}/admin/compte/#jeton=${reset}`
     const sent = await attempt('Lien de récupération non envoyé :', mailer.sendMail({ from: { name: 'Portfolio', address: SMTP_USER }, to: ADMIN_EMAIL, subject: 'Back-office : choisir un nouveau mot de passe', text: `Pour choisir un nouveau mot de passe, ouvre ce lien dans les 30 minutes :\n\n${link}\n\nTu n'as rien demandé ? Ignore ce message, ton mot de passe ne change pas.` }))
     return sent ? answer(200) : answer(503, 'mail')
   }
@@ -137,6 +146,35 @@ async function admin(req, res, action) {
   if (action === 'nouveau' && !(await isReset(body.reset))) return answer(401, 'link')
   await setPassword(body.next)
   answer(200)
+}
+
+/** Les médias du back-office, rangés sur Zipline. */
+async function library(req, res, action) {
+  const answer = answerTo(res)
+  if (!(await session(req))) return answer(401, 'session')
+  try {
+    if (!action && req.method === 'GET') return answer(200, null, await medias.list())
+    if (action === 'envoyer') {
+      if (req.method !== 'POST') return answer(405, 'method')
+      if (foreign(req)) return answer(403, 'origin')
+      if (Number(req.headers['content-length']) > medias.MAX_FILE) return answer(413, 'size')
+      const asked = new URL(req.url, 'http://local').searchParams
+      return answer(201, null, await medias.upload(req, req.headers['content-type'], asked.get('nom') ?? '', asked.get('flag')))
+    }
+    const refusal = refused(req)
+    if (refusal) return answer(...refusal)
+    const { id, flag, files } = (await read(req)) ?? {}
+    if (action === 'ranger' && Array.isArray(files)) await medias.tidy(files, flag)
+    else if (action === 'corbeille') await medias.discard(id)
+    else if (action === 'restaurer') await medias.restore(id, flag)
+    else if (action === 'supprimer') await medias.erase(id)
+    else return answer(404, 'action')
+    answer(200)
+  } catch (error) {
+    if (!(error instanceof medias.Refusal)) throw error
+    console.error('Médias :', error.message)
+    answer(...error.answer)
+  }
 }
 
 /** Le CMS parle à GitHub par ici : sans session valable, rien ne passe. */
@@ -164,6 +202,7 @@ export const server = createServer((req, res) => {
   const path = req.url.split('?')[0]
   const run = (work) => void work.catch((error) => { console.error(error); if (!res.headersSent) res.writeHead(500); res.end() })
   if (path === '/api/contact') return run(contact(req, res))
+  if (path === '/api/admin/medias' || path.startsWith('/api/admin/medias/')) return run(library(req, res, path.slice('/api/admin/medias/'.length)))
   if (path.startsWith('/api/admin/')) return run(admin(req, res, path.slice('/api/admin/'.length)))
   if (path === '/api/graphql') return run(cms(req, res, '/graphql'))
   if (path.startsWith('/api/v3/')) return run(cms(req, res, req.url.slice('/api/v3'.length)))
@@ -172,6 +211,8 @@ export const server = createServer((req, res) => {
   if (path.startsWith('/MassamaTheDev/')) return void res.writeHead(302, { Location: `https://github.com${req.url}` }).end()
   pages(req, res)
 })
+// Une vidéo sur une connexion lente dépasse les cinq minutes que Node accorde par défaut.
+server.requestTimeout = 30 * 60_000
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   server.listen(Number(PORT), () => console.log(`Portfolio sur le port ${PORT}`))

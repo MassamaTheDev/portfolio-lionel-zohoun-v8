@@ -6,6 +6,8 @@ RUN npm ci
 COPY . .
 # L'adresse du site, par exemple https://mon-domaine.fr : à renseigner dans Coolify, « Build Variable » cochée.
 ARG SITE_URL
+# L'adresse de Zipline, elle aussi en « Build Variable ». Le token, lui, n'a rien à faire ici.
+ARG ZIPLINE_URL
 RUN npm run build
 
 # Étape 2 : ne garder que le site fini et son petit serveur.
@@ -14,7 +16,7 @@ ENV NODE_ENV=production PORT=3000 MESSAGES_FILE=/data/messages.jsonl
 WORKDIR /app/server
 COPY server/package.json server/package-lock.json ./
 RUN npm ci --omit=dev
-COPY server/index.mjs server/admin.mjs ./
+COPY server/index.mjs server/admin.mjs server/medias.mjs ./
 COPY --from=build /app/dist ../dist
 RUN mkdir /data && chown node:node /data
 USER node

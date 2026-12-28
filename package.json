@@ -4,12 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build && vite build --ssr src/prerender.tsx --outDir .prerender && node scripts/prerender.mjs",
-    "build:apercu": "vite build --mode apercu --outDir apercu",
+    "dev": "node --env-file-if-exists=.env scripts/medias.mjs && vite",
+    "build": "node --env-file-if-exists=.env scripts/medias.mjs && tsc -b && vite build && vite build --ssr src/prerender.tsx --outDir .prerender && node scripts/prerender.mjs",
+    "build:apercu": "node --env-file-if-exists=.env scripts/medias.mjs && vite build --mode apercu --outDir apercu",
     "lint": "oxlint",
     "start": "npm --prefix server start",
-    "test": "node --test src/data/data.test.mjs && npm --prefix server test"
+    "test": "node --test src/data/data.test.mjs scripts/medias.test.mjs && npm --prefix server test"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",

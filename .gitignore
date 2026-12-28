@@ -25,5 +25,6 @@ dist-ssr
 apercu
 .prerender
 messages.jsonl
+src/assets/zipline
 admin.json
 .env

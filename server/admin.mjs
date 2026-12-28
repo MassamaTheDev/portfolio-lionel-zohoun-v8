@@ -64,6 +64,22 @@ const github = (path, init = {}) => fetch(GITHUB_API + path, { ...init, headers:
 /** Vrai si GitHub accepte encore notre jeton : ces jetons expirent. */
 export const githubReady = async () => Boolean(GITHUB_TOKEN) && (await github('/user')).ok
 
+/** Les flags, les projets et les photos tels qu'ils sont sur GitHub : à jour même avant la reconstruction du site. */
+export async function savedContent() {
+  const answer = await github('/graphql', {
+    method: 'POST',
+    signal: AbortSignal.timeout(20_000),
+    body: JSON.stringify({ query: `{ repository(owner: "MassamaTheDev", name: "portfolio-lionel-zohoun-v8") {
+      sorting: object(expression: "main:src/data/classement.json") { ... on Blob { text } }
+      photos: object(expression: "main:src/data/photos.json") { ... on Blob { text } }
+      projects: object(expression: "main:src/data/projets") { ... on Tree { entries { object { ... on Blob { text } } } } }
+    } }` }),
+  })
+  if (!answer.ok) throw new Error(`GitHub a répondu ${answer.status}`)
+  const { sorting, photos, projects } = (await answer.json()).data.repository
+  return { flags: JSON.parse(sorting.text).flags ?? [], photos: JSON.parse(photos.text).photos ?? [], projects: projects.entries.map(({ object }) => JSON.parse(object.text)) }
+}
+
 /** Transmet une demande du back-office à GitHub, en remplaçant la session par le vrai jeton. */
 export async function toGithub(req, res, path) {
   const headers = {}
